@@ -31,3 +31,4 @@ object.partition(x, v => v % 2 == 1);
 [:ledger:]: https://unpkg.com/@extra-object/partition/
 [partition]: https://github.com/nodef/extra-object/wiki/partition
 [partitionAs]: https://github.com/nodef/extra-object/wiki/partitionAs
+[:vhs:]: https://asciinema.org/a/338477

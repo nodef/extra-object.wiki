@@ -47,3 +47,4 @@ object.rejectAt(x, ['b', 'd']);
 [filter]: https://github.com/nodef/extra-object/wiki/filter
 [filterAt]: https://github.com/nodef/extra-object/wiki/filterAt
 [reject]: https://github.com/nodef/extra-object/wiki/reject
+[:vhs:]: https://asciinema.org/a/338484

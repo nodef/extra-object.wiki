@@ -40,3 +40,4 @@ object.isSubobject(x, y, null, v => Math.abs(v));
 [subobject]: https://github.com/nodef/extra-object/wiki/subobject
 [subobjects]: https://github.com/nodef/extra-object/wiki/subobjects
 [isSubobject]: https://github.com/nodef/extra-object/wiki/isSubobject
+[:vhs:]: https://asciinema.org/a/338470

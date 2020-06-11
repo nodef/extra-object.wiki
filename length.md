@@ -25,3 +25,4 @@ object.length(x);
 [:ledger:]: https://unpkg.com/@extra-object/length/
 [size]: https://github.com/nodef/extra-object/wiki/size
 [isEmpty]: https://github.com/nodef/extra-object/wiki/isEmpty
+[:vhs:]: https://asciinema.org/a/338474

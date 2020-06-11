@@ -45,3 +45,4 @@ object.union$(x, y, (a, b) => b);
 [difference]: https://github.com/nodef/extra-object/wiki/difference
 [symmetricDifference]: https://github.com/nodef/extra-object/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-object/wiki/isDisjoint
+[:vhs:]: https://asciinema.org/a/338503

@@ -24,3 +24,4 @@ object.fromEntries(es);
 [:ledger:]: https://unpkg.com/@extra-object/from-entries/
 [fromEntries]: https://github.com/nodef/extra-object/wiki/fromEntries
 [fromLists]: https://github.com/nodef/extra-object/wiki/fromLists
+[:vhs:]: https://asciinema.org/a/338458

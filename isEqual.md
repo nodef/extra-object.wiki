@@ -38,3 +38,4 @@ object.isEqual(x, {a: 11, b: 12}, null, v => v % 10);
 [:ledger:]: https://unpkg.com/@extra-object/is-equal/
 [compare]: https://github.com/nodef/extra-object/wiki/compare
 [isEqual]: https://github.com/nodef/extra-object/wiki/isEqual
+[:vhs:]: https://asciinema.org/a/338468

@@ -39,3 +39,4 @@ var x = {a: 1, b: 2, c: 3};
 [subobject]: https://github.com/nodef/extra-object/wiki/subobject
 [subobjects]: https://github.com/nodef/extra-object/wiki/subobjects
 [isSubobject]: https://github.com/nodef/extra-object/wiki/isSubobject
+[:vhs:]: https://asciinema.org/a/338496
