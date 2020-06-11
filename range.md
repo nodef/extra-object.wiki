@@ -1,4 +1,5 @@
 Finds smallest and largest entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [min], [max], [range].
 
 ```javascript
 object.range(x, [fc], [fm]);
@@ -7,6 +8,24 @@ object.range(x, [fc], [fm]);
 // fm: map function (v, k, x)
 // --> [smallest, largest]
 ```
+
+```javascript
+const object = require('extra-object');
+
+var x = {a: 1, b: 2, c: -3, d: -4};
+object.range(x);
+// [ [ 'd', -4 ], [ 'b', 2 ] ]
+
+object.range(x, (a, b) => Math.abs(a) - Math.abs(b));
+// [ [ 'a', 1 ], [ 'd', -4 ] ]
+
+object.range(x, null, v => Math.abs(v));
+// [ [ 'a', 1 ], [ 'd', -4 ] ]
+```
+
+### references
+
+- [range: MATLAB](https://www.mathworks.com/help/stats/range.html)
 
 [:running:]: https://npm.runkit.com/@extra-object/range
 [:vhs:]: https://asciinema.org/a/338288
