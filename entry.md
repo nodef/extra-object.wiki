@@ -23,7 +23,6 @@ object.entry(x, 0.5);
 - [Array.sample: sugarjs](https://sugarjs.com/docs/#/Array/sample)
 
 [:running:]: https://npm.runkit.com/@extra-object/entry
-[:vhs:]: https://asciinema.org/a/338261
 [:package:]: https://www.npmjs.com/package/@extra-object/entry
 [:moon:]: https://www.npmjs.com/package/@extra-object/entry.min
 [:ledger:]: https://unpkg.com/@extra-object/entry/

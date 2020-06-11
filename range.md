@@ -28,7 +28,6 @@ object.range(x, null, v => Math.abs(v));
 - [range: MATLAB](https://www.mathworks.com/help/stats/range.html)
 
 [:running:]: https://npm.runkit.com/@extra-object/range
-[:vhs:]: https://asciinema.org/a/338288
 [:package:]: https://www.npmjs.com/package/@extra-object/range
 [:moon:]: https://www.npmjs.com/package/@extra-object/range.min
 [:ledger:]: https://unpkg.com/@extra-object/range/

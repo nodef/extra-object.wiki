@@ -25,7 +25,6 @@ object.concat(x, y, z);
 - [Array.add: sugarjs](https://sugarjs.com/docs/#/Array/add)
 
 [:running:]: https://npm.runkit.com/@extra-object/concat
-[:vhs:]: https://asciinema.org/a/338335
 [:package:]: https://www.npmjs.com/package/@extra-object/concat
 [:moon:]: https://www.npmjs.com/package/@extra-object/concat.min
 [:ledger:]: https://unpkg.com/@extra-object/concat/

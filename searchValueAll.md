@@ -31,7 +31,6 @@ object.searchValueAll(x, 2, null, v => Math.abs(v));
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
 [:running:]: https://npm.runkit.com/@extra-object/search-value-all
-[:vhs:]: https://asciinema.org/a/338298
 [:package:]: https://www.npmjs.com/package/@extra-object/search-value-all
 [:moon:]: https://www.npmjs.com/package/@extra-object/search-value-all.min
 [:ledger:]: https://unpkg.com/@extra-object/search-value-all/

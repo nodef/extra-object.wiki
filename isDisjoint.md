@@ -24,7 +24,6 @@ object.isDisjoint(x, {d: 4});
 - [Set.isdisjoint: Python](https://www.programiz.com/python-programming/methods/set/isdisjoint)
 
 [:running:]: https://npm.runkit.com/@extra-object/is-disjoint
-[:vhs:]: https://asciinema.org/a/338275
 [:package:]: https://www.npmjs.com/package/@extra-object/is-disjoint
 [:moon:]: https://www.npmjs.com/package/@extra-object/is-disjoint.min
 [:ledger:]: https://unpkg.com/@extra-object/is-disjoint/

@@ -30,7 +30,6 @@ object.subobject(x, 2, 0.3);
 - [Seeding the random number generator in Javascript](https://stackoverflow.com/a/47593316/1413259)
 
 [:running:]: https://npm.runkit.com/@extra-object/subobject
-[:vhs:]: https://asciinema.org/a/338303
 [:package:]: https://www.npmjs.com/package/@extra-object/subobject
 [:moon:]: https://www.npmjs.com/package/@extra-object/subobject.min
 [:ledger:]: https://unpkg.com/@extra-object/subobject/

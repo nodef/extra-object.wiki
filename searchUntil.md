@@ -8,7 +8,6 @@ object.searchUntil(x, fn, [ths]);
 ```
 
 [:running:]: https://npm.runkit.com/@extra-object/search-until
-[:vhs:]: https://asciinema.org/a/338296
 [:package:]: https://www.npmjs.com/package/@extra-object/search-until
 [:moon:]: https://www.npmjs.com/package/@extra-object/search-until.min
 [:ledger:]: https://unpkg.com/@extra-object/search-until/

@@ -33,7 +33,6 @@ object.isEqual(x, {a: 11, b: 12}, null, v => v % 10);
 - [shallow-equal: @moroshko](https://www.npmjs.com/package/shallow-equal)
 
 [:running:]: https://npm.runkit.com/@extra-object/is-equal
-[:vhs:]: https://asciinema.org/a/338278
 [:package:]: https://www.npmjs.com/package/@extra-object/is-equal
 [:moon:]: https://www.npmjs.com/package/@extra-object/is-equal.min
 [:ledger:]: https://unpkg.com/@extra-object/is-equal/

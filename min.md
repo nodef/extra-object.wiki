@@ -28,7 +28,6 @@ object.min(x, null, v => Math.abs(v));
 - [Array.min: sugarjs](https://sugarjs.com/docs/#/Array/min)
 
 [:running:]: https://npm.runkit.com/@extra-object/min
-[:vhs:]: https://asciinema.org/a/338286
 [:package:]: https://www.npmjs.com/package/@extra-object/min
 [:moon:]: https://www.npmjs.com/package/@extra-object/min.min
 [:ledger:]: https://unpkg.com/@extra-object/min/

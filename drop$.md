@@ -31,7 +31,6 @@ object.drop$(x, 3);
 - [_.drop: lodash](https://lodash.com/docs/4.17.15#drop)
 
 [:running:]: https://npm.runkit.com/@extra-object/drop-update
-[:vhs:]: https://asciinema.org/a/338258
 [:package:]: https://www.npmjs.com/package/@extra-object/drop-update
 [:moon:]: https://www.npmjs.com/package/@extra-object/drop-update.min
 [:ledger:]: https://unpkg.com/@extra-object/drop-update/

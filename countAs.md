@@ -28,7 +28,6 @@ object.countAs(x, v => v % 2);
 - [count-iterable-values: @zeke](https://www.npmjs.com/package/count-iterable-values)
 
 [:running:]: https://npm.runkit.com/@extra-object/count-as
-[:vhs:]: https://asciinema.org/a/338256
 [:package:]: https://www.npmjs.com/package/@extra-object/count-as
 [:moon:]: https://www.npmjs.com/package/@extra-object/count-as.min
 [:ledger:]: https://unpkg.com/@extra-object/count-as/

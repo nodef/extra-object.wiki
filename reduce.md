@@ -27,7 +27,6 @@ object.reduce(x, (acc, v) => acc+v, 100);
 - [Array.reduce: sugarjs](https://sugarjs.com/docs/#/ES5/Array/reduce)
 
 [:running:]: https://npm.runkit.com/@extra-object/reduce
-[:vhs:]: https://asciinema.org/a/338289
 [:package:]: https://www.npmjs.com/package/@extra-object/reduce
 [:moon:]: https://www.npmjs.com/package/@extra-object/reduce.min
 [:ledger:]: https://unpkg.com/@extra-object/reduce/

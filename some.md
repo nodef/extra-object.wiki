@@ -26,7 +26,6 @@ object.some(x, v => v < 0);
 - [Array.some: sugarjs](https://sugarjs.com/docs/#/Array/some)
 
 [:running:]: https://npm.runkit.com/@extra-object/some
-[:vhs:]: https://asciinema.org/a/338302
 [:package:]: https://www.npmjs.com/package/@extra-object/some
 [:moon:]: https://www.npmjs.com/package/@extra-object/some.min
 [:ledger:]: https://unpkg.com/@extra-object/some/

@@ -27,7 +27,6 @@ object.shift$(x);
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
 
 [:running:]: https://npm.runkit.com/@extra-object/shift-update
-[:vhs:]: https://asciinema.org/a/338299
 [:package:]: https://www.npmjs.com/package/@extra-object/shift-update
 [:moon:]: https://www.npmjs.com/package/@extra-object/shift-update.min
 [:ledger:]: https://unpkg.com/@extra-object/shift-update/

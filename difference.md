@@ -31,7 +31,6 @@ object.difference(x, y);
 - [Array.remove: sugarjs](https://sugarjs.com/docs/#/Array/remove)
 
 [:running:]: https://npm.runkit.com/@extra-object/difference
-[:vhs:]: https://asciinema.org/a/338257
 [:package:]: https://www.npmjs.com/package/@extra-object/difference
 [:moon:]: https://www.npmjs.com/package/@extra-object/difference.min
 [:ledger:]: https://unpkg.com/@extra-object/difference/

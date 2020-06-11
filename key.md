@@ -23,7 +23,6 @@ object.key(x, 0.5);
 - [Array.sample: sugarjs](https://sugarjs.com/docs/#/Array/sample)
 
 [:running:]: https://npm.runkit.com/@extra-object/key
-[:vhs:]: https://asciinema.org/a/338282
 [:package:]: https://www.npmjs.com/package/@extra-object/key
 [:moon:]: https://www.npmjs.com/package/@extra-object/key.min
 [:ledger:]: https://unpkg.com/@extra-object/key/

@@ -26,7 +26,6 @@ object.partition(x, v => v % 2 == 1);
 - [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
 
 [:running:]: https://npm.runkit.com/@extra-object/partition
-[:vhs:]: https://asciinema.org/a/338287
 [:package:]: https://www.npmjs.com/package/@extra-object/partition
 [:moon:]: https://www.npmjs.com/package/@extra-object/partition.min
 [:ledger:]: https://unpkg.com/@extra-object/partition/

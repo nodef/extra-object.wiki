@@ -31,7 +31,6 @@ object.flatMap(x, v => object.flat(v));
 - [Array.flatten: sugarjs](https://sugarjs.com/docs/#/Array/flatten)
 
 [:running:]: https://npm.runkit.com/@extra-object/flat-map
-[:vhs:]: https://asciinema.org/a/338268
 [:package:]: https://www.npmjs.com/package/@extra-object/flat-map
 [:moon:]: https://www.npmjs.com/package/@extra-object/flat-map.min
 [:ledger:]: https://unpkg.com/@extra-object/flat-map/

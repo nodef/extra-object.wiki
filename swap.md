@@ -26,7 +26,6 @@ object.swap(x, 'a', 'd');
 - [pure-swap: @alferov](https://www.npmjs.com/package/pure-swap)
 
 [:running:]: https://npm.runkit.com/@extra-object/swap
-[:vhs:]: https://asciinema.org/a/338306
 [:package:]: https://www.npmjs.com/package/@extra-object/swap
 [:moon:]: https://www.npmjs.com/package/@extra-object/swap.min
 [:ledger:]: https://unpkg.com/@extra-object/swap/

@@ -30,7 +30,6 @@ object.intersection(x, y, (a, b) => b);
 - [Array.intersect: sugarjs](https://sugarjs.com/docs/#/Array/intersect)
 
 [:running:]: https://npm.runkit.com/@extra-object/intersection
-[:vhs:]: https://asciinema.org/a/338272
 [:package:]: https://www.npmjs.com/package/@extra-object/intersection
 [:moon:]: https://www.npmjs.com/package/@extra-object/intersection.min
 [:ledger:]: https://unpkg.com/@extra-object/intersection/

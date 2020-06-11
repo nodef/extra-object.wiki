@@ -25,7 +25,6 @@ object.partitionAs(x, v => v % 3);
 - [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
 
 [:running:]: https://npm.runkit.com/@extra-object/partition-as
-[:vhs:]: https://asciinema.org/a/338287
 [:package:]: https://www.npmjs.com/package/@extra-object/partition-as
 [:moon:]: https://www.npmjs.com/package/@extra-object/partition-as.min
 [:ledger:]: https://unpkg.com/@extra-object/partition-as/

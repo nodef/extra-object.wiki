@@ -27,7 +27,6 @@ object.take(x, 3);
 - [Array.to: sugarjs](https://sugarjs.com/docs/#/Array/to)
 
 [:running:]: https://npm.runkit.com/@extra-object/take
-[:vhs:]: https://asciinema.org/a/338310
 [:package:]: https://www.npmjs.com/package/@extra-object/take
 [:moon:]: https://www.npmjs.com/package/@extra-object/take.min
 [:ledger:]: https://unpkg.com/@extra-object/take/

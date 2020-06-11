@@ -25,7 +25,6 @@ object.intersectionKeys(x, y);
 - [Array.intersect: sugarjs](https://sugarjs.com/docs/#/Array/intersect)
 
 [:running:]: https://npm.runkit.com/@extra-object/intersection-keys
-[:vhs:]: https://asciinema.org/a/338273
 [:package:]: https://www.npmjs.com/package/@extra-object/intersection-keys
 [:moon:]: https://www.npmjs.com/package/@extra-object/intersection-keys.min
 [:ledger:]: https://unpkg.com/@extra-object/intersection-keys/

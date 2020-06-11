@@ -27,7 +27,6 @@ object.every(x, v => v > -10);
 - [Array.none: sugarjs](https://sugarjs.com/docs/#/Array/none)
 
 [:running:]: https://npm.runkit.com/@extra-object/every
-[:vhs:]: https://asciinema.org/a/338262
 [:package:]: https://www.npmjs.com/package/@extra-object/every
 [:moon:]: https://www.npmjs.com/package/@extra-object/every.min
 [:ledger:]: https://unpkg.com/@extra-object/every/

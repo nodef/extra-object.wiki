@@ -31,7 +31,6 @@ object.symmetricDifference(x, y);
 - [Array.remove: sugarjs](https://sugarjs.com/docs/#/Array/remove)
 
 [:running:]: https://npm.runkit.com/@extra-object/symmetric-difference
-[:vhs:]: https://asciinema.org/a/338307
 [:package:]: https://www.npmjs.com/package/@extra-object/symmetric-difference
 [:moon:]: https://www.npmjs.com/package/@extra-object/symmetric-difference.min
 [:ledger:]: https://unpkg.com/@extra-object/symmetric-difference/

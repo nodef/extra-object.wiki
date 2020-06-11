@@ -29,7 +29,6 @@ object.isEntry(x, ['c', 3], null, v => Math.abs(v));
 - [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)
 
 [:running:]: https://npm.runkit.com/@extra-object/is-entry
-[:vhs:]: https://asciinema.org/a/338277
 [:package:]: https://www.npmjs.com/package/@extra-object/is-entry
 [:moon:]: https://www.npmjs.com/package/@extra-object/is-entry.min
 [:ledger:]: https://unpkg.com/@extra-object/is-entry/

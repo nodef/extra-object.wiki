@@ -44,4 +44,3 @@ object.chunk(x, 4, 3);
 [:package:]: https://www.npmjs.com/package/@extra-object/chunk
 [:moon:]: https://www.npmjs.com/package/@extra-object/chunk.min
 [:ledger:]: https://unpkg.com/@extra-object/chunk/
-[:vhs:]: https://asciinema.org/a/338332

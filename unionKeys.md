@@ -25,7 +25,6 @@ object.unionKeys(x, y);
 - [Array.union: sugarjs](https://sugarjs.com/docs/#/Array/union)
 
 [:running:]: https://npm.runkit.com/@extra-object/union-keys
-[:vhs:]: https://asciinema.org/a/338313
 [:package:]: https://www.npmjs.com/package/@extra-object/union-keys
 [:moon:]: https://www.npmjs.com/package/@extra-object/union-keys.min
 [:ledger:]: https://unpkg.com/@extra-object/union-keys/

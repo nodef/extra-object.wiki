@@ -42,7 +42,6 @@ object.filterAt$(x, ['b', 'd']);
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
 
 [:running:]: https://npm.runkit.com/@extra-object/filter-at-update
-[:vhs:]: https://asciinema.org/a/338265
 [:package:]: https://www.npmjs.com/package/@extra-object/filter-at-update
 [:moon:]: https://www.npmjs.com/package/@extra-object/filter-at-update.min
 [:ledger:]: https://unpkg.com/@extra-object/filter-at-update/

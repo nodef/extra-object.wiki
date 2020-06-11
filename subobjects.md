@@ -33,7 +33,6 @@ var x = {a: 1, b: 2, c: 3};
 - [Data.List.subsequences: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:subsequences)
 
 [:running:]: https://npm.runkit.com/@extra-object/subobjects
-[:vhs:]: https://asciinema.org/a/338304
 [:package:]: https://www.npmjs.com/package/@extra-object/subobjects
 [:moon:]: https://www.npmjs.com/package/@extra-object/subobjects.min
 [:ledger:]: https://unpkg.com/@extra-object/subobjects/

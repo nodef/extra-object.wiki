@@ -34,7 +34,6 @@ object.isSubobject(x, y, null, v => Math.abs(v));
 - [List-Extra.isSubsequenceOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSubsequenceOf)
 
 [:running:]: https://npm.runkit.com/@extra-object/is-subobject
-[:vhs:]: https://asciinema.org/a/338280
 [:package:]: https://www.npmjs.com/package/@extra-object/is-subobject
 [:moon:]: https://www.npmjs.com/package/@extra-object/is-subobject.min
 [:ledger:]: https://unpkg.com/@extra-object/is-subobject/

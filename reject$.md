@@ -43,7 +43,6 @@ object.reject$(x, v => v % 2 === 0);
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
 
 [:running:]: https://npm.runkit.com/@extra-object/reject-update
-[:vhs:]: https://asciinema.org/a/338290
 [:package:]: https://www.npmjs.com/package/@extra-object/reject-update
 [:moon:]: https://www.npmjs.com/package/@extra-object/reject-update.min
 [:ledger:]: https://unpkg.com/@extra-object/reject-update/

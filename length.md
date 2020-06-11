@@ -20,7 +20,6 @@ object.length(x);
 - [Array.length: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)
 
 [:running:]: https://npm.runkit.com/@extra-object/length
-[:vhs:]: https://asciinema.org/a/338284
 [:package:]: https://www.npmjs.com/package/@extra-object/length
 [:moon:]: https://www.npmjs.com/package/@extra-object/length.min
 [:ledger:]: https://unpkg.com/@extra-object/length/

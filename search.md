@@ -27,7 +27,6 @@ object.search(x, v => v === 4);
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
 [:running:]: https://npm.runkit.com/@extra-object/search
-[:vhs:]: https://asciinema.org/a/338294
 [:package:]: https://www.npmjs.com/package/@extra-object/search
 [:moon:]: https://www.npmjs.com/package/@extra-object/search.min
 [:ledger:]: https://unpkg.com/@extra-object/search/

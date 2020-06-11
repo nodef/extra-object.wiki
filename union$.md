@@ -36,7 +36,6 @@ object.union$(x, y, (a, b) => b);
 - [Array.union: sugarjs](https://sugarjs.com/docs/#/Array/union)
 
 [:running:]: https://npm.runkit.com/@extra-object/union-update
-[:vhs:]: https://asciinema.org/a/338311
 [:package:]: https://www.npmjs.com/package/@extra-object/union-update
 [:moon:]: https://www.npmjs.com/package/@extra-object/union-update.min
 [:ledger:]: https://unpkg.com/@extra-object/union-update/

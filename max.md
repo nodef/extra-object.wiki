@@ -28,7 +28,6 @@ object.max(x, null, v => Math.abs(v));
 - [Array.max: sugarjs](https://sugarjs.com/docs/#/Array/max)
 
 [:running:]: https://npm.runkit.com/@extra-object/max
-[:vhs:]: https://asciinema.org/a/338285
 [:package:]: https://www.npmjs.com/package/@extra-object/max
 [:moon:]: https://www.npmjs.com/package/@extra-object/max.min
 [:ledger:]: https://unpkg.com/@extra-object/max/

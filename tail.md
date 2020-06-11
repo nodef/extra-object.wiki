@@ -22,7 +22,6 @@ object.tail({a: 1});
 - [_.tail: lodash](https://lodash.com/docs/4.17.15#tail)
 
 [:running:]: https://npm.runkit.com/@extra-object/tail
-[:vhs:]: https://asciinema.org/a/338308
 [:package:]: https://www.npmjs.com/package/@extra-object/tail
 [:moon:]: https://www.npmjs.com/package/@extra-object/tail.min
 [:ledger:]: https://unpkg.com/@extra-object/tail/

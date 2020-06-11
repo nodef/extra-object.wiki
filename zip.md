@@ -43,7 +43,6 @@ object.zip([x, y], null, array.head, 0);
 - [Array.zip: sugarjs](https://sugarjs.com/docs/#/Array/zip)
 
 [:running:]: https://npm.runkit.com/@extra-object/zip
-[:vhs:]: https://asciinema.org/a/338316
 [:package:]: https://www.npmjs.com/package/@extra-object/zip
 [:moon:]: https://www.npmjs.com/package/@extra-object/zip.min
 [:ledger:]: https://unpkg.com/@extra-object/zip/

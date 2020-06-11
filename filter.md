@@ -38,7 +38,6 @@ object.filter(x, v => v % 2 === 0);
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
 
 [:running:]: https://npm.runkit.com/@extra-object/filter
-[:vhs:]: https://asciinema.org/a/338264
 [:package:]: https://www.npmjs.com/package/@extra-object/filter
 [:moon:]: https://www.npmjs.com/package/@extra-object/filter.min
 [:ledger:]: https://unpkg.com/@extra-object/filter/
