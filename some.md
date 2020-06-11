@@ -1,4 +1,5 @@
 Checks if any value satisfies a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [some], [every].
 
 ```javascript
 object.some(x, fn, [ths]);
@@ -6,6 +7,23 @@ object.some(x, fn, [ths]);
 // fn:  test function (v, k, x)
 // ths: this argument
 ```
+
+```javascript
+const object = require('extra-object');
+
+var x = {a: 1, b: 2, c: -3, d: -4};
+object.some(x, v => v > 10);
+// false
+
+object.some(x, v => v < 0);
+// true
+```
+
+### references
+
+- [Array.prototype.some: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/some)
+- [any: Python](https://docs.python.org/3/library/functions.html#any)
+- [Array.some: sugarjs](https://sugarjs.com/docs/#/Array/some)
 
 [:running:]: https://npm.runkit.com/@extra-object/some
 [:vhs:]: https://asciinema.org/a/338302

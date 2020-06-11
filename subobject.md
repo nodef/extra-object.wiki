@@ -1,4 +1,5 @@
 Picks an arbitrary subobject. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [subobject], [subobjects], [isSubobject].
 
 ```javascript
 object.subobject(x, [n], [r]);
@@ -6,6 +7,27 @@ object.subobject(x, [n], [r]);
 // n: number of entries (-1 => any)
 // r: random seed 0->1
 ```
+
+```javascript
+const object = require('extra-object');
+
+var x = {a: 1, b: 2, c: 3, d: 4};
+object.subobject(x);
+// { a: 1 }
+
+object.subobject(x, 3, 0.3);
+// { a: 1, b: 2, d: 4 }
+
+object.subobject(x, 2, 0.3);
+// { b: 2, d: 4 }
+```
+
+### references
+
+- [shuffle: PHP](https://www.php.net/manual/en/function.shuffle.php)
+- [shuffle-seed: @webcaetano](https://www.npmjs.com/package/shuffle-seed)
+- [shuffle-array: @pazguille](https://www.npmjs.com/package/shuffle-array)
+- [Seeding the random number generator in Javascript](https://stackoverflow.com/a/47593316/1413259)
 
 [:running:]: https://npm.runkit.com/@extra-object/subobject
 [:vhs:]: https://asciinema.org/a/338303
