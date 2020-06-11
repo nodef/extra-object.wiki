@@ -4,6 +4,7 @@ Gets size of object. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 object.size(x);
 // x: an object
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/size
 [:vhs:]: https://asciinema.org/a/338301
 [:package:]: https://www.npmjs.com/package/@extra-object/size

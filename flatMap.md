@@ -6,6 +6,7 @@ object.flatMap(x, fn, [ths]);
 // fn:  map function (v, k, x)
 // ths: this argument
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/flat-map
 [:vhs:]: https://asciinema.org/a/338268
 [:package:]: https://www.npmjs.com/package/@extra-object/flat-map

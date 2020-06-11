@@ -6,6 +6,7 @@ object.count(x, fn, [ths]);
 // fn:  test function (v, k, x)
 // ths: this argument
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/count
 [:vhs:]: https://asciinema.org/a/338255
 [:package:]: https://www.npmjs.com/package/@extra-object/count

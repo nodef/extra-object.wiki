@@ -6,6 +6,7 @@ object.some(x, fn, [ths]);
 // fn:  test function (v, k, x)
 // ths: this argument
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/some
 [:vhs:]: https://asciinema.org/a/338302
 [:package:]: https://www.npmjs.com/package/@extra-object/some

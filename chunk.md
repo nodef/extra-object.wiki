@@ -6,6 +6,7 @@ object.chunk(x, [n], [s]);
 // n: chunk size (1)
 // s: chunk step (n)
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/chunk
 [:package:]: https://www.npmjs.com/package/@extra-object/chunk
 [:moon:]: https://www.npmjs.com/package/@extra-object/chunk.min

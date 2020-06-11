@@ -7,6 +7,7 @@ object.union$(x, y, [fn]);
 // fn: combine function (a, b)
 // --> x
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/union-update
 [:vhs:]: https://asciinema.org/a/338311
 [:package:]: https://www.npmjs.com/package/@extra-object/union-update

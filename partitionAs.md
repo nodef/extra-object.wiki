@@ -6,6 +6,7 @@ object.partitionAs(x, fn, [ths]);
 // fn:  map function (v, k, x)
 // ths: this argument
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/partition-as
 [:vhs:]: https://asciinema.org/a/338287
 [:package:]: https://www.npmjs.com/package/@extra-object/partition-as

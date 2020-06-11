@@ -7,6 +7,7 @@ object.zip(xs, [fm], [ft], [vd]);
 // ft: till function (dones) (some)
 // vd: default value
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/zip
 [:vhs:]: https://asciinema.org/a/338316
 [:package:]: https://www.npmjs.com/package/@extra-object/zip

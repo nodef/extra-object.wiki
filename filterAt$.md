@@ -6,6 +6,7 @@ object.filterAt$(x, ks);
 // ks: keys
 // --> x
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/filter-at-update
 [:vhs:]: https://asciinema.org/a/338265
 [:package:]: https://www.npmjs.com/package/@extra-object/filter-at-update

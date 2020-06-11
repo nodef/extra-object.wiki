@@ -6,6 +6,7 @@ object.concat$(x, ...ys);
 // ys: other objects
 // --> x
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/concat-update
 [:vhs:]: https://asciinema.org/a/338334
 [:package:]: https://www.npmjs.com/package/@extra-object/concat-update

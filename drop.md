@@ -5,6 +5,7 @@ object.drop(x, [n]);
 // x: an object
 // n: number of entries (1)
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/drop
 [:vhs:]: https://asciinema.org/a/338259
 [:package:]: https://www.npmjs.com/package/@extra-object/drop

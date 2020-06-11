@@ -8,6 +8,7 @@ object.compare(x, y, [fc], [fm]);
 // fm: map function (v, k, x)
 // --> x=y: 0, otherwise: -ve/+ve
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/compare
 [:package:]: https://www.npmjs.com/package/@extra-object/compare
 [:moon:]: https://www.npmjs.com/package/@extra-object/compare.min

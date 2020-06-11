@@ -5,6 +5,7 @@ object.value(x, [r]);
 // x: an object
 // r: random seed 0->1
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/value
 [:vhs:]: https://asciinema.org/a/338314
 [:package:]: https://www.npmjs.com/package/@extra-object/value

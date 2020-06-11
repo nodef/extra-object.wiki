@@ -7,6 +7,7 @@ object.filter$(x, fn, [ths]);
 // ths: this argument
 // --> x
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/filter-update
 [:vhs:]: https://asciinema.org/a/338263
 [:package:]: https://www.npmjs.com/package/@extra-object/filter-update

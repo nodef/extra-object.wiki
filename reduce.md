@@ -6,6 +6,7 @@ object.reduce(x, fn, [acc]);
 // fn:  reduce function (acc, v, k, x)
 // acc: initial value
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/reduce
 [:vhs:]: https://asciinema.org/a/338289
 [:package:]: https://www.npmjs.com/package/@extra-object/reduce

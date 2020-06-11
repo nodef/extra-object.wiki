@@ -6,6 +6,7 @@ object.max(x, [fc], [fm]);
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/max
 [:vhs:]: https://asciinema.org/a/338285
 [:package:]: https://www.npmjs.com/package/@extra-object/max

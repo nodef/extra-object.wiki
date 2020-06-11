@@ -7,6 +7,7 @@ object.swap$(x, k, l);
 // l: another key
 // --> x
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/swap-update
 [:vhs:]: https://asciinema.org/a/338305
 [:package:]: https://www.npmjs.com/package/@extra-object/swap-update

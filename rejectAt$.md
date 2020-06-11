@@ -6,6 +6,7 @@ object.rejectAt$(x, ks);
 // ks: keys
 // --> x
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/reject-at-update
 [:vhs:]: https://asciinema.org/a/338292
 [:package:]: https://www.npmjs.com/package/@extra-object/reject-at-update

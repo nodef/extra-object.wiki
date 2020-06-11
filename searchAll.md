@@ -6,6 +6,7 @@ object.searchAll(x, fn, [ths]);
 // fn:  test function (v, k, x)
 // ths: this argument
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/search-all
 [:vhs:]: https://asciinema.org/a/338295
 [:package:]: https://www.npmjs.com/package/@extra-object/search-all

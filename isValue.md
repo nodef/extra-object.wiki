@@ -7,6 +7,7 @@ object.isValue(x, v, [fc], [fm]);
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/is-value
 [:vhs:]: https://asciinema.org/a/338281
 [:package:]: https://www.npmjs.com/package/@extra-object/is-value

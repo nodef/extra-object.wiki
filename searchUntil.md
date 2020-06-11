@@ -6,6 +6,7 @@ object.searchUntil(x, fn, [ths]);
 // fn:  test function (v, k, x)
 // ths: this argument
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/search-until
 [:vhs:]: https://asciinema.org/a/338296
 [:package:]: https://www.npmjs.com/package/@extra-object/search-until

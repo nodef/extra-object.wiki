@@ -5,6 +5,7 @@ object.difference(x, y);
 // x: an object
 // y: another object
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/difference
 [:vhs:]: https://asciinema.org/a/338257
 [:package:]: https://www.npmjs.com/package/@extra-object/difference

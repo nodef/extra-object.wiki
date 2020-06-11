@@ -4,6 +4,7 @@ Gets first entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 object.head(x);
 // x: an object
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/head
 [:vhs:]: https://asciinema.org/a/338271
 [:package:]: https://www.npmjs.com/package/@extra-object/head

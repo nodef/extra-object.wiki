@@ -5,6 +5,7 @@ object.cartesianProduct(xs, [fn]);
 // xs: objects
 // fn: map function (v, null, null)
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/cartesian-product
 [:package:]: https://www.npmjs.com/package/@extra-object/cartesian-product
 [:moon:]: https://www.npmjs.com/package/@extra-object/cartesian-product.min

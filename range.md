@@ -7,6 +7,7 @@ object.range(x, [fc], [fm]);
 // fm: map function (v, k, x)
 // --> [smallest, largest]
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/range
 [:vhs:]: https://asciinema.org/a/338288
 [:package:]: https://www.npmjs.com/package/@extra-object/range

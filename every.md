@@ -6,6 +6,7 @@ object.every(x, fn, [ths]);
 // fn:  test function (v, k, x)
 // ths: this argument
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/every
 [:vhs:]: https://asciinema.org/a/338262
 [:package:]: https://www.npmjs.com/package/@extra-object/every

@@ -6,6 +6,7 @@ object.reject(x, fn, [ths]);
 // fn:  test function (v, k, x)
 // ths: this argument
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/reject
 [:vhs:]: https://asciinema.org/a/338291
 [:package:]: https://www.npmjs.com/package/@extra-object/reject

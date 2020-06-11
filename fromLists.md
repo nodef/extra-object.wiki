@@ -4,6 +4,7 @@ Creates object from lisst. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 object.fromLists(ls);
 // ls: lists, i.e. [keys, values]
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/from-lists
 [:vhs:]: https://asciinema.org/a/338270
 [:package:]: https://www.npmjs.com/package/@extra-object/from-lists

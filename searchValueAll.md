@@ -7,6 +7,7 @@ object.searchValueAll(x, v, [fc], [fm]);
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/search-value-all
 [:vhs:]: https://asciinema.org/a/338298
 [:package:]: https://www.npmjs.com/package/@extra-object/search-value-all

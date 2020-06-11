@@ -4,6 +4,7 @@ Gets object without the first entry. [:running:] [:vhs:] [:package:] [:moon:] [:
 object.tail(x);
 // x: an object
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/tail
 [:vhs:]: https://asciinema.org/a/338308
 [:package:]: https://www.npmjs.com/package/@extra-object/tail

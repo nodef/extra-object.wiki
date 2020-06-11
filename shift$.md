@@ -5,6 +5,7 @@ object.shift$(x);
 // x: an object (updated)
 // --> x
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/shift-update
 [:vhs:]: https://asciinema.org/a/338299
 [:package:]: https://www.npmjs.com/package/@extra-object/shift-update

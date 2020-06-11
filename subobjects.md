@@ -5,6 +5,7 @@ object.subobjects(x, [n]);
 // x: an object
 // n: number of entries (-1 => any)
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/subobjects
 [:vhs:]: https://asciinema.org/a/338304
 [:package:]: https://www.npmjs.com/package/@extra-object/subobjects

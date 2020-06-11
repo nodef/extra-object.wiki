@@ -5,6 +5,7 @@ object.symmetricDifference(x, y);
 // x: an object
 // y: another object
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/symmetric-difference
 [:vhs:]: https://asciinema.org/a/338307
 [:package:]: https://www.npmjs.com/package/@extra-object/symmetric-difference

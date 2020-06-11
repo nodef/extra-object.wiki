@@ -6,6 +6,7 @@ object.intersection(x, y, [fn]);
 // y:  another object
 // fn: combine function (a, b)
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/intersection
 [:vhs:]: https://asciinema.org/a/338272
 [:package:]: https://www.npmjs.com/package/@extra-object/intersection

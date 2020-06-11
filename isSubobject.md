@@ -7,6 +7,7 @@ object.isSubobject(x, y, [fc], [fm]);
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/is-subobject
 [:vhs:]: https://asciinema.org/a/338280
 [:package:]: https://www.npmjs.com/package/@extra-object/is-subobject

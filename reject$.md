@@ -7,6 +7,7 @@ object.reject$(x, fn, [ths]);
 // ths: this argument
 // --> x
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/reject-update
 [:vhs:]: https://asciinema.org/a/338290
 [:package:]: https://www.npmjs.com/package/@extra-object/reject-update

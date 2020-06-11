@@ -6,6 +6,7 @@ object.swap(x, k, l);
 // k: a key
 // l: another key
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/swap
 [:vhs:]: https://asciinema.org/a/338306
 [:package:]: https://www.npmjs.com/package/@extra-object/swap

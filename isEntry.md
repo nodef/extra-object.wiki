@@ -7,6 +7,7 @@ object.isEntry(x, e, [fc], [fm]);
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/is-entry
 [:vhs:]: https://asciinema.org/a/338277
 [:package:]: https://www.npmjs.com/package/@extra-object/is-entry

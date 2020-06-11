@@ -4,6 +4,7 @@ Combines entries from objects, preferring last. [:running:] [:vhs:] [:package:] 
 object.concat(...xs);
 // xs: objects
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/concat
 [:vhs:]: https://asciinema.org/a/338335
 [:package:]: https://www.npmjs.com/package/@extra-object/concat

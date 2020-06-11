@@ -5,6 +5,7 @@ object.filterAt(x, ks);
 // x:  an object
 // ks: keys
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/filter-at
 [:vhs:]: https://asciinema.org/a/338266
 [:package:]: https://www.npmjs.com/package/@extra-object/filter-at

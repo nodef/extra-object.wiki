@@ -4,6 +4,7 @@ Lists all keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 object.keys(x);
 // x: an object
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/keys
 [:vhs:]: https://asciinema.org/a/338283
 [:package:]: https://www.npmjs.com/package/@extra-object/keys

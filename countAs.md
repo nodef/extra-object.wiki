@@ -7,6 +7,7 @@ object.countAs(x, fn, [ths]);
 // ths: this argument
 // --> Map {value => count}
 ```
+
 [:running:]: https://npm.runkit.com/@extra-object/count-as
 [:vhs:]: https://asciinema.org/a/338256
 [:package:]: https://www.npmjs.com/package/@extra-object/count-as
