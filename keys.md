@@ -1,9 +1,22 @@
 Lists all keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [key], [keys], [isKey].
 
 ```javascript
 object.keys(x);
 // x: an object
 ```
+
+```javascript
+const object = require('extra-object');
+
+var x = {a: 1, b: 2, c: 3};
+object.keys(x);
+// [ 'a', 'b', 'c' ]
+```
+
+### references
+
+- [Array.prototype.values: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/values)
 
 [:running:]: https://npm.runkit.com/@extra-object/keys
 [:vhs:]: https://asciinema.org/a/338283
