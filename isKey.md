@@ -1,10 +1,27 @@
 Checks if object has a key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [key], [keys], [isKey].
 
 ```javascript
 object.isKey(x, k);
 // x: an object
 // k: key?
 ```
+
+```javascript
+const object = require('extra-object');
+
+var x = {a: 1, b: 2, c: -3};
+object.isKey(x, 'd');
+// false
+
+object.isKey(x, 'c');
+// true
+```
+
+### references
+
+- [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
+- [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)
 
 [:running:]: https://npm.runkit.com/@extra-object/is-key
 [:vhs:]: https://asciinema.org/a/338279
