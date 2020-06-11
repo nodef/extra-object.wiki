@@ -31,3 +31,6 @@ object.searchAll(x, v => Math.abs(v) === 2);
 [:package:]: https://www.npmjs.com/package/@extra-object/search-all
 [:moon:]: https://www.npmjs.com/package/@extra-object/search-all.min
 [:ledger:]: https://unpkg.com/@extra-object/search-all/
+[search]: https://github.com/nodef/extra-object/wiki/search
+[searchAll]: https://github.com/nodef/extra-object/wiki/searchAll
+[searchValue]: https://github.com/nodef/extra-object/wiki/searchValue

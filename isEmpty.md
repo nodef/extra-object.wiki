@@ -30,3 +30,5 @@ object.isEmpty(x);
 [:package:]: https://www.npmjs.com/package/@extra-object/is-empty
 [:moon:]: https://www.npmjs.com/package/@extra-object/is-empty.min
 [:ledger:]: https://unpkg.com/@extra-object/is-empty/
+[size]: https://github.com/nodef/extra-object/wiki/size
+[isEmpty]: https://github.com/nodef/extra-object/wiki/isEmpty

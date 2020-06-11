@@ -31,3 +31,6 @@ object.take(x, 3);
 [:package:]: https://www.npmjs.com/package/@extra-object/take
 [:moon:]: https://www.npmjs.com/package/@extra-object/take.min
 [:ledger:]: https://unpkg.com/@extra-object/take/
+[take]: https://github.com/nodef/extra-object/wiki/take
+[take$]: https://github.com/nodef/extra-object/wiki/take$
+[drop]: https://github.com/nodef/extra-object/wiki/drop

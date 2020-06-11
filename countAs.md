@@ -32,3 +32,5 @@ object.countAs(x, v => v % 2);
 [:package:]: https://www.npmjs.com/package/@extra-object/count-as
 [:moon:]: https://www.npmjs.com/package/@extra-object/count-as.min
 [:ledger:]: https://unpkg.com/@extra-object/count-as/
+[count]: https://github.com/nodef/extra-object/wiki/count
+[countAs]: https://github.com/nodef/extra-object/wiki/countAs

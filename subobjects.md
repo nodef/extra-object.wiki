@@ -37,3 +37,6 @@ var x = {a: 1, b: 2, c: 3};
 [:package:]: https://www.npmjs.com/package/@extra-object/subobjects
 [:moon:]: https://www.npmjs.com/package/@extra-object/subobjects.min
 [:ledger:]: https://unpkg.com/@extra-object/subobjects/
+[subobject]: https://github.com/nodef/extra-object/wiki/subobject
+[subobjects]: https://github.com/nodef/extra-object/wiki/subobjects
+[isSubobject]: https://github.com/nodef/extra-object/wiki/isSubobject

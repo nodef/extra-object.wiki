@@ -46,3 +46,10 @@ object.rejectAt$(x, ['b', 'd']);
 [:package:]: https://www.npmjs.com/package/@extra-object/reject-at-update
 [:moon:]: https://www.npmjs.com/package/@extra-object/reject-at-update.min
 [:ledger:]: https://unpkg.com/@extra-object/reject-at-update/
+[rejectAt]: https://github.com/nodef/extra-object/wiki/rejectAt
+[rejectAt$]: https://github.com/nodef/extra-object/wiki/rejectAt$
+[map]: https://github.com/nodef/extra-object/wiki/map
+[reduce]: https://github.com/nodef/extra-object/wiki/reduce
+[filter]: https://github.com/nodef/extra-object/wiki/filter
+[filterAt]: https://github.com/nodef/extra-object/wiki/filterAt
+[reject]: https://github.com/nodef/extra-object/wiki/reject

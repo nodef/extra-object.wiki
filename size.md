@@ -24,3 +24,5 @@ object.size(x);
 [:package:]: https://www.npmjs.com/package/@extra-object/size
 [:moon:]: https://www.npmjs.com/package/@extra-object/size.min
 [:ledger:]: https://unpkg.com/@extra-object/size/
+[size]: https://github.com/nodef/extra-object/wiki/size
+[isEmpty]: https://github.com/nodef/extra-object/wiki/isEmpty

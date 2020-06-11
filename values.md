@@ -23,3 +23,6 @@ object.values(x);
 [:package:]: https://www.npmjs.com/package/@extra-object/values
 [:moon:]: https://www.npmjs.com/package/@extra-object/values.min
 [:ledger:]: https://unpkg.com/@extra-object/values/
+[value]: https://github.com/nodef/extra-object/wiki/value
+[values]: https://github.com/nodef/extra-object/wiki/values
+[isValue]: https://github.com/nodef/extra-object/wiki/isValue

@@ -28,3 +28,6 @@ object.isKey(x, 'c');
 [:package:]: https://www.npmjs.com/package/@extra-object/is-key
 [:moon:]: https://www.npmjs.com/package/@extra-object/is-key.min
 [:ledger:]: https://unpkg.com/@extra-object/is-key/
+[key]: https://github.com/nodef/extra-object/wiki/key
+[keys]: https://github.com/nodef/extra-object/wiki/keys
+[isKey]: https://github.com/nodef/extra-object/wiki/isKey

@@ -30,3 +30,5 @@ object.swap(x, 'a', 'd');
 [:package:]: https://www.npmjs.com/package/@extra-object/swap
 [:moon:]: https://www.npmjs.com/package/@extra-object/swap.min
 [:ledger:]: https://unpkg.com/@extra-object/swap/
+[swap]: https://github.com/nodef/extra-object/wiki/swap
+[swap$]: https://github.com/nodef/extra-object/wiki/swap$

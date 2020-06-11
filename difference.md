@@ -35,3 +35,8 @@ object.difference(x, y);
 [:package:]: https://www.npmjs.com/package/@extra-object/difference
 [:moon:]: https://www.npmjs.com/package/@extra-object/difference.min
 [:ledger:]: https://unpkg.com/@extra-object/difference/
+[union]: https://github.com/nodef/extra-object/wiki/union
+[intersection]: https://github.com/nodef/extra-object/wiki/intersection
+[difference]: https://github.com/nodef/extra-object/wiki/difference
+[symmetricDifference]: https://github.com/nodef/extra-object/wiki/symmetricDifference
+[isDisjoint]: https://github.com/nodef/extra-object/wiki/isDisjoint

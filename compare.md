@@ -44,3 +44,5 @@ object.compare(x, y, null, v => Math.abs(v));
 [:moon:]: https://www.npmjs.com/package/@extra-object/compare.min
 [:ledger:]: https://unpkg.com/@extra-object/compare/
 [:vhs:]: https://asciinema.org/a/338333
+[compare]: https://github.com/nodef/extra-object/wiki/compare
+[isEqual]: https://github.com/nodef/extra-object/wiki/isEqual

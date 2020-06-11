@@ -29,3 +29,5 @@ object.partitionAs(x, v => v % 3);
 [:package:]: https://www.npmjs.com/package/@extra-object/partition-as
 [:moon:]: https://www.npmjs.com/package/@extra-object/partition-as.min
 [:ledger:]: https://unpkg.com/@extra-object/partition-as/
+[partition]: https://github.com/nodef/extra-object/wiki/partition
+[partitionAs]: https://github.com/nodef/extra-object/wiki/partitionAs

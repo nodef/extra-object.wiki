@@ -38,3 +38,6 @@ object.isSubobject(x, y, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-object/is-subobject
 [:moon:]: https://www.npmjs.com/package/@extra-object/is-subobject.min
 [:ledger:]: https://unpkg.com/@extra-object/is-subobject/
+[subobject]: https://github.com/nodef/extra-object/wiki/subobject
+[subobjects]: https://github.com/nodef/extra-object/wiki/subobjects
+[isSubobject]: https://github.com/nodef/extra-object/wiki/isSubobject

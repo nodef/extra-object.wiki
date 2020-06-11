@@ -33,3 +33,6 @@ object.isValue(x, 3, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-object/is-value
 [:moon:]: https://www.npmjs.com/package/@extra-object/is-value.min
 [:ledger:]: https://unpkg.com/@extra-object/is-value/
+[value]: https://github.com/nodef/extra-object/wiki/value
+[values]: https://github.com/nodef/extra-object/wiki/values
+[isValue]: https://github.com/nodef/extra-object/wiki/isValue

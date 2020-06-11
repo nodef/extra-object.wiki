@@ -31,3 +31,5 @@ object.every(x, v => v > -10);
 [:package:]: https://www.npmjs.com/package/@extra-object/every
 [:moon:]: https://www.npmjs.com/package/@extra-object/every.min
 [:ledger:]: https://unpkg.com/@extra-object/every/
+[some]: https://github.com/nodef/extra-object/wiki/some
+[every]: https://github.com/nodef/extra-object/wiki/every

@@ -31,3 +31,9 @@ object.reduce(x, (acc, v) => acc+v, 100);
 [:package:]: https://www.npmjs.com/package/@extra-object/reduce
 [:moon:]: https://www.npmjs.com/package/@extra-object/reduce.min
 [:ledger:]: https://unpkg.com/@extra-object/reduce/
+[map]: https://github.com/nodef/extra-object/wiki/map
+[reduce]: https://github.com/nodef/extra-object/wiki/reduce
+[filter]: https://github.com/nodef/extra-object/wiki/filter
+[filterAt]: https://github.com/nodef/extra-object/wiki/filterAt
+[reject]: https://github.com/nodef/extra-object/wiki/reject
+[rejectAt]: https://github.com/nodef/extra-object/wiki/rejectAt

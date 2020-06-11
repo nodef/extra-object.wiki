@@ -46,3 +46,10 @@ object.filterAt$(x, ['b', 'd']);
 [:package:]: https://www.npmjs.com/package/@extra-object/filter-at-update
 [:moon:]: https://www.npmjs.com/package/@extra-object/filter-at-update.min
 [:ledger:]: https://unpkg.com/@extra-object/filter-at-update/
+[filterAt]: https://github.com/nodef/extra-object/wiki/filterAt
+[filterAt$]: https://github.com/nodef/extra-object/wiki/filterAt$
+[map]: https://github.com/nodef/extra-object/wiki/map
+[reduce]: https://github.com/nodef/extra-object/wiki/reduce
+[filter]: https://github.com/nodef/extra-object/wiki/filter
+[reject]: https://github.com/nodef/extra-object/wiki/reject
+[rejectAt]: https://github.com/nodef/extra-object/wiki/rejectAt

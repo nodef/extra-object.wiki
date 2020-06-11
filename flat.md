@@ -34,3 +34,5 @@ object.flat(x, 2);
 [:package:]: https://www.npmjs.com/package/@extra-object/flat
 [:moon:]: https://www.npmjs.com/package/@extra-object/flat.min
 [:ledger:]: https://unpkg.com/@extra-object/flat/
+[flat]: https://github.com/nodef/extra-object/wiki/flat
+[flatMap]: https://github.com/nodef/extra-object/wiki/flatMap

@@ -26,3 +26,5 @@ object.tail({a: 1});
 [:package:]: https://www.npmjs.com/package/@extra-object/tail
 [:moon:]: https://www.npmjs.com/package/@extra-object/tail.min
 [:ledger:]: https://unpkg.com/@extra-object/tail/
+[head]: https://github.com/nodef/extra-object/wiki/head
+[tail]: https://github.com/nodef/extra-object/wiki/tail

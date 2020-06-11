@@ -1,11 +1,12 @@
-Segregates values by similarity. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Segregates values by test result. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [partition], [partitionAs].
 
 ```javascript
-object.partitionAs(x, fn, [ths]);
+object.partition(x, fn, [ths]);
 // x:   an object
-// fn:  map function (v, k, x)
+// fn:  test function (v, k, x)
 // ths: this argument
+// --> [satisfies, doesnt]
 ```
 
 ```javascript
@@ -29,3 +30,5 @@ object.partition(x, v => v % 2 == 1);
 [:package:]: https://www.npmjs.com/package/@extra-object/partition
 [:moon:]: https://www.npmjs.com/package/@extra-object/partition.min
 [:ledger:]: https://unpkg.com/@extra-object/partition/
+[partition]: https://github.com/nodef/extra-object/wiki/partition
+[partitionAs]: https://github.com/nodef/extra-object/wiki/partitionAs

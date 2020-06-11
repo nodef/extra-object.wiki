@@ -35,3 +35,6 @@ object.searchValue(x, 2, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-object/search-value
 [:moon:]: https://www.npmjs.com/package/@extra-object/search-value.min
 [:ledger:]: https://unpkg.com/@extra-object/search-value/
+[searchValue]: https://github.com/nodef/extra-object/wiki/searchValue
+[searchValueAll]: https://github.com/nodef/extra-object/wiki/searchValueAll
+[search]: https://github.com/nodef/extra-object/wiki/search

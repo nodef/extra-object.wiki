@@ -30,3 +30,5 @@ object.some(x, v => v < 0);
 [:package:]: https://www.npmjs.com/package/@extra-object/some
 [:moon:]: https://www.npmjs.com/package/@extra-object/some.min
 [:ledger:]: https://unpkg.com/@extra-object/some/
+[some]: https://github.com/nodef/extra-object/wiki/some
+[every]: https://github.com/nodef/extra-object/wiki/every

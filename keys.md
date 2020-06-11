@@ -23,3 +23,6 @@ object.keys(x);
 [:package:]: https://www.npmjs.com/package/@extra-object/keys
 [:moon:]: https://www.npmjs.com/package/@extra-object/keys.min
 [:ledger:]: https://unpkg.com/@extra-object/keys/
+[key]: https://github.com/nodef/extra-object/wiki/key
+[keys]: https://github.com/nodef/extra-object/wiki/keys
+[isKey]: https://github.com/nodef/extra-object/wiki/isKey

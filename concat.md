@@ -29,3 +29,5 @@ object.concat(x, y, z);
 [:package:]: https://www.npmjs.com/package/@extra-object/concat
 [:moon:]: https://www.npmjs.com/package/@extra-object/concat.min
 [:ledger:]: https://unpkg.com/@extra-object/concat/
+[concat]: https://github.com/nodef/extra-object/wiki/concat
+[concat$]: https://github.com/nodef/extra-object/wiki/concat$

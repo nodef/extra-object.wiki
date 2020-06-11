@@ -31,3 +31,6 @@ object.search(x, v => v === 4);
 [:package:]: https://www.npmjs.com/package/@extra-object/search
 [:moon:]: https://www.npmjs.com/package/@extra-object/search.min
 [:ledger:]: https://unpkg.com/@extra-object/search/
+[search]: https://github.com/nodef/extra-object/wiki/search
+[searchAll]: https://github.com/nodef/extra-object/wiki/searchAll
+[searchValue]: https://github.com/nodef/extra-object/wiki/searchValue

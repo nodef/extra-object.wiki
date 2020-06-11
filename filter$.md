@@ -30,3 +30,10 @@ object.filter$(x, v => v % 2 === 0);
 [:package:]: https://www.npmjs.com/package/@extra-object/filter-update
 [:moon:]: https://www.npmjs.com/package/@extra-object/filter-update.min
 [:ledger:]: https://unpkg.com/@extra-object/filter-update/
+[filter]: https://github.com/nodef/extra-object/wiki/filter
+[filter$]: https://github.com/nodef/extra-object/wiki/filter$
+[map]: https://github.com/nodef/extra-object/wiki/map
+[reduce]: https://github.com/nodef/extra-object/wiki/reduce
+[filterAt]: https://github.com/nodef/extra-object/wiki/filterAt
+[reject]: https://github.com/nodef/extra-object/wiki/reject
+[rejectAt]: https://github.com/nodef/extra-object/wiki/rejectAt

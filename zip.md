@@ -47,3 +47,5 @@ object.zip([x, y], null, array.head, 0);
 [:package:]: https://www.npmjs.com/package/@extra-object/zip
 [:moon:]: https://www.npmjs.com/package/@extra-object/zip.min
 [:ledger:]: https://unpkg.com/@extra-object/zip/
+[cartesianProduct]: https://github.com/nodef/extra-object/wiki/cartesianProduct
+[zip]: https://github.com/nodef/extra-object/wiki/zip

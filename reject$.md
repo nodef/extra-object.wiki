@@ -47,3 +47,10 @@ object.reject$(x, v => v % 2 === 0);
 [:package:]: https://www.npmjs.com/package/@extra-object/reject-update
 [:moon:]: https://www.npmjs.com/package/@extra-object/reject-update.min
 [:ledger:]: https://unpkg.com/@extra-object/reject-update/
+[reject]: https://github.com/nodef/extra-object/wiki/reject
+[reject$]: https://github.com/nodef/extra-object/wiki/reject$
+[map]: https://github.com/nodef/extra-object/wiki/map
+[reduce]: https://github.com/nodef/extra-object/wiki/reduce
+[filter]: https://github.com/nodef/extra-object/wiki/filter
+[filterAt]: https://github.com/nodef/extra-object/wiki/filterAt
+[rejectAt]: https://github.com/nodef/extra-object/wiki/rejectAt

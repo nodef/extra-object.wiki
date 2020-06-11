@@ -27,3 +27,5 @@ object.head({});
 [:package:]: https://www.npmjs.com/package/@extra-object/head
 [:moon:]: https://www.npmjs.com/package/@extra-object/head.min
 [:ledger:]: https://unpkg.com/@extra-object/head/
+[head]: https://github.com/nodef/extra-object/wiki/head
+[tail]: https://github.com/nodef/extra-object/wiki/tail

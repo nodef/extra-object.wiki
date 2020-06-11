@@ -23,3 +23,6 @@ object.entries(x);
 [:package:]: https://www.npmjs.com/package/@extra-object/entries
 [:moon:]: https://www.npmjs.com/package/@extra-object/entries.min
 [:ledger:]: https://unpkg.com/@extra-object/entries/
+[keys]: https://github.com/nodef/extra-object/wiki/keys
+[values]: https://github.com/nodef/extra-object/wiki/values
+[entries]: https://github.com/nodef/extra-object/wiki/entries

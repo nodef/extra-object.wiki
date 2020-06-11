@@ -2,7 +2,7 @@ Flattens nested object, using map function. [:running:] [:vhs:] [:package:] [:mo
 > Alternatives: [flat], [flatMap].
 
 ```javascript
-object.flatMap(x, fn, [ths]);
+object.flatMap(x, [fn], [ths]);
 // x:   a nested object
 // fn:  map function (v, k, x)
 // ths: this argument
@@ -35,3 +35,5 @@ object.flatMap(x, v => object.flat(v));
 [:package:]: https://www.npmjs.com/package/@extra-object/flat-map
 [:moon:]: https://www.npmjs.com/package/@extra-object/flat-map.min
 [:ledger:]: https://unpkg.com/@extra-object/flat-map/
+[flat]: https://github.com/nodef/extra-object/wiki/flat
+[flatMap]: https://github.com/nodef/extra-object/wiki/flatMap

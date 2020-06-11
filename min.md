@@ -32,3 +32,6 @@ object.min(x, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-object/min
 [:moon:]: https://www.npmjs.com/package/@extra-object/min.min
 [:ledger:]: https://unpkg.com/@extra-object/min/
+[min]: https://github.com/nodef/extra-object/wiki/min
+[max]: https://github.com/nodef/extra-object/wiki/max
+[range]: https://github.com/nodef/extra-object/wiki/range

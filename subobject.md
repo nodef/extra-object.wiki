@@ -34,3 +34,6 @@ object.subobject(x, 2, 0.3);
 [:package:]: https://www.npmjs.com/package/@extra-object/subobject
 [:moon:]: https://www.npmjs.com/package/@extra-object/subobject.min
 [:ledger:]: https://unpkg.com/@extra-object/subobject/
+[subobject]: https://github.com/nodef/extra-object/wiki/subobject
+[subobjects]: https://github.com/nodef/extra-object/wiki/subobjects
+[isSubobject]: https://github.com/nodef/extra-object/wiki/isSubobject

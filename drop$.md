@@ -35,3 +35,6 @@ object.drop$(x, 3);
 [:package:]: https://www.npmjs.com/package/@extra-object/drop-update
 [:moon:]: https://www.npmjs.com/package/@extra-object/drop-update.min
 [:ledger:]: https://unpkg.com/@extra-object/drop-update/
+[drop]: https://github.com/nodef/extra-object/wiki/drop
+[drop$]: https://github.com/nodef/extra-object/wiki/drop$
+[take]: https://github.com/nodef/extra-object/wiki/take

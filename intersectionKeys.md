@@ -29,3 +29,5 @@ object.intersectionKeys(x, y);
 [:package:]: https://www.npmjs.com/package/@extra-object/intersection-keys
 [:moon:]: https://www.npmjs.com/package/@extra-object/intersection-keys.min
 [:ledger:]: https://unpkg.com/@extra-object/intersection-keys/
+[unionKeys]: https://github.com/nodef/extra-object/wiki/unionKeys
+[intersectionKeys]: https://github.com/nodef/extra-object/wiki/intersectionKeys

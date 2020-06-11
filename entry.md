@@ -27,3 +27,6 @@ object.entry(x, 0.5);
 [:package:]: https://www.npmjs.com/package/@extra-object/entry
 [:moon:]: https://www.npmjs.com/package/@extra-object/entry.min
 [:ledger:]: https://unpkg.com/@extra-object/entry/
+[entry]: https://github.com/nodef/extra-object/wiki/entry
+[entries]: https://github.com/nodef/extra-object/wiki/entries
+[isEntry]: https://github.com/nodef/extra-object/wiki/isEntry

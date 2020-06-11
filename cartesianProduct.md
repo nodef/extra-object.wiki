@@ -48,3 +48,5 @@ var y = {d: 10, e: 20};
 [:moon:]: https://www.npmjs.com/package/@extra-object/cartesian-product.min
 [:ledger:]: https://unpkg.com/@extra-object/cartesian-product/
 [:vhs:]: https://asciinema.org/a/338331
+[cartesianProduct]: https://github.com/nodef/extra-object/wiki/cartesianProduct
+[zip]: https://github.com/nodef/extra-object/wiki/zip

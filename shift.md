@@ -28,3 +28,5 @@ object.shift(x);
 [:package:]: https://www.npmjs.com/package/@extra-object/shift
 [:moon:]: https://www.npmjs.com/package/@extra-object/shift.min
 [:ledger:]: https://unpkg.com/@extra-object/shift/
+[shift]: https://github.com/nodef/extra-object/wiki/shift
+[shift$]: https://github.com/nodef/extra-object/wiki/shift$

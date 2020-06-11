@@ -27,3 +27,6 @@ object.value(x, 0.5);
 [:package:]: https://www.npmjs.com/package/@extra-object/value
 [:moon:]: https://www.npmjs.com/package/@extra-object/value.min
 [:ledger:]: https://unpkg.com/@extra-object/value/
+[value]: https://github.com/nodef/extra-object/wiki/value
+[values]: https://github.com/nodef/extra-object/wiki/values
+[isValue]: https://github.com/nodef/extra-object/wiki/isValue

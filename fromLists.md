@@ -23,3 +23,5 @@ object.fromLists(ls);
 [:package:]: https://www.npmjs.com/package/@extra-object/from-lists
 [:moon:]: https://www.npmjs.com/package/@extra-object/from-lists.min
 [:ledger:]: https://unpkg.com/@extra-object/from-lists/
+[fromEntries]: https://github.com/nodef/extra-object/wiki/fromEntries
+[fromLists]: https://github.com/nodef/extra-object/wiki/fromLists
