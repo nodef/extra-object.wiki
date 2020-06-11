@@ -1,9 +1,22 @@
 Creates object from entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [fromEntries], [fromLists].
 
 ```javascript
 object.fromEntries(es);
 // es: entries
 ```
+
+```javascript
+const object = require('extra-object');
+
+var es = [['a', 1], ['b', 2], ['c', 3]];
+object.fromEntries(es);
+// { a: 1, b: 2, c: 3 }
+```
+
+### references
+
+- [Array.prototype.entries: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries)
 
 [:running:]: https://npm.runkit.com/@extra-object/from-entries
 [:vhs:]: https://asciinema.org/a/338269
