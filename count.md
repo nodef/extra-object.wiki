@@ -32,4 +32,3 @@ object.count(x, v => v % 2 === 0);
 [:ledger:]: https://unpkg.com/@extra-object/count/
 [count]: https://github.com/nodef/extra-object/wiki/count
 [countAs]: https://github.com/nodef/extra-object/wiki/countAs
-[:vhs:]: https://asciinema.org/a/338438

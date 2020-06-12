@@ -48,4 +48,3 @@ object.zip([x, y], null, array.head, 0);
 [:ledger:]: https://unpkg.com/@extra-object/zip/
 [cartesianProduct]: https://github.com/nodef/extra-object/wiki/cartesianProduct
 [zip]: https://github.com/nodef/extra-object/wiki/zip
-[:vhs:]: https://asciinema.org/a/338508

@@ -31,4 +31,3 @@ object.isEmpty(x);
 [:ledger:]: https://unpkg.com/@extra-object/is-empty/
 [size]: https://github.com/nodef/extra-object/wiki/size
 [isEmpty]: https://github.com/nodef/extra-object/wiki/isEmpty
-[:vhs:]: https://asciinema.org/a/338465

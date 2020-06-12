@@ -29,7 +29,6 @@ object.scanUntil(x, v => v % 8 === 0);
 [:package:]: https://www.npmjs.com/package/@extra-object/search-until
 [:moon:]: https://www.npmjs.com/package/@extra-object/search-until.min
 [:ledger:]: https://unpkg.com/@extra-object/search-until/
-[:vhs:]: https://asciinema.org/a/338488
 [scanWhile]: https://github.com/nodef/extra-object/wiki/scanWhile
 [scanUntil]: https://github.com/nodef/extra-object/wiki/scanUntil
 [:running:]: https://npm.runkit.com/@extra-object/scan-until

@@ -27,4 +27,3 @@ object.is(1);
 [:package:]: https://www.npmjs.com/package/@extra-object/is
 [:moon:]: https://www.npmjs.com/package/@extra-object/is.min
 [:ledger:]: https://unpkg.com/@extra-object/is/
-[:vhs:]: https://asciinema.org/a/338463

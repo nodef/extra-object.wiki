@@ -38,4 +38,3 @@ object.take$(x, 3);
 [take]: https://github.com/nodef/extra-object/wiki/take
 [take$]: https://github.com/nodef/extra-object/wiki/take$
 [drop]: https://github.com/nodef/extra-object/wiki/drop
-[:vhs:]: https://asciinema.org/a/338501

@@ -48,4 +48,3 @@ object.reject(x, v => v % 2 === 0);
 [filter]: https://github.com/nodef/extra-object/wiki/filter
 [filterAt]: https://github.com/nodef/extra-object/wiki/filterAt
 [rejectAt]: https://github.com/nodef/extra-object/wiki/rejectAt
-[:vhs:]: https://asciinema.org/a/338482

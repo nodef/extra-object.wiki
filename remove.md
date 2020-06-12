@@ -25,7 +25,6 @@ object.remove(x, 'd');
 - [List.set: Java](https://docs.oracle.com/javase/7/docs/api/java/util/List.html#set(int,%20E))
 
 [:running:]: https://npm.runkit.com/@extra-object/remove
-[:vhs:]: https://asciinema.org/a/338667
 [:package:]: https://www.npmjs.com/package/@extra-object/remove
 [:moon:]: https://www.npmjs.com/package/@extra-object/remove.min
 [:ledger:]: https://unpkg.com/@extra-object/remove/

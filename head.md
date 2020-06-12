@@ -28,4 +28,3 @@ object.head({});
 [:ledger:]: https://unpkg.com/@extra-object/head/
 [head]: https://github.com/nodef/extra-object/wiki/head
 [tail]: https://github.com/nodef/extra-object/wiki/tail
-[:vhs:]: https://asciinema.org/a/338460

@@ -35,4 +35,3 @@ object.flat(x, 2);
 [:ledger:]: https://unpkg.com/@extra-object/flat/
 [flat]: https://github.com/nodef/extra-object/wiki/flat
 [flatMap]: https://github.com/nodef/extra-object/wiki/flatMap
-[:vhs:]: https://asciinema.org/a/338456

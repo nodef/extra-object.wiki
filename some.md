@@ -31,4 +31,3 @@ object.some(x, v => v < 0);
 [:ledger:]: https://unpkg.com/@extra-object/some/
 [some]: https://github.com/nodef/extra-object/wiki/some
 [every]: https://github.com/nodef/extra-object/wiki/every
-[:vhs:]: https://asciinema.org/a/338494

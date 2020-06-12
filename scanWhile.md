@@ -26,7 +26,6 @@ object.scanWhile(x, v => v % 8 !== 0);
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
 [:running:]: https://npm.runkit.com/@extra-object/search-while
-[:vhs:]: https://asciinema.org/a/338668
 [:package:]: https://www.npmjs.com/package/@extra-object/search-while
 [:moon:]: https://www.npmjs.com/package/@extra-object/search-while.min
 [:ledger:]: https://unpkg.com/@extra-object/search-while/

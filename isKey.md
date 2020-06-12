@@ -30,4 +30,3 @@ object.isKey(x, 'c');
 [key]: https://github.com/nodef/extra-object/wiki/key
 [keys]: https://github.com/nodef/extra-object/wiki/keys
 [isKey]: https://github.com/nodef/extra-object/wiki/isKey
-[:vhs:]: https://asciinema.org/a/338469

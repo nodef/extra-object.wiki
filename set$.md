@@ -30,7 +30,6 @@ object.set$(x, 'd', 80);
 - [List.set: Java](https://docs.oracle.com/javase/7/docs/api/java/util/List.html#set(int,%20E))
 
 [:running:]: https://npm.runkit.com/@extra-object/set-update
-[:vhs:]: https://asciinema.org/a/338669
 [:package:]: https://www.npmjs.com/package/@extra-object/set-update
 [:moon:]: https://www.npmjs.com/package/@extra-object/set-update.min
 [:ledger:]: https://unpkg.com/@extra-object/set-update/

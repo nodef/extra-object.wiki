@@ -36,4 +36,3 @@ object.concat$(x, y, z);
 [:ledger:]: https://unpkg.com/@extra-object/concat-update/
 [concat]: https://github.com/nodef/extra-object/wiki/concat
 [concat$]: https://github.com/nodef/extra-object/wiki/concat$
-[:vhs:]: https://asciinema.org/a/338436

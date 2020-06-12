@@ -25,4 +25,3 @@ object.entries(x);
 [keys]: https://github.com/nodef/extra-object/wiki/keys
 [values]: https://github.com/nodef/extra-object/wiki/values
 [entries]: https://github.com/nodef/extra-object/wiki/entries
-[:vhs:]: https://asciinema.org/a/338445

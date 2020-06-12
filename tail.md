@@ -27,4 +27,3 @@ object.tail({a: 1});
 [:ledger:]: https://unpkg.com/@extra-object/tail/
 [head]: https://github.com/nodef/extra-object/wiki/head
 [tail]: https://github.com/nodef/extra-object/wiki/tail
-[:vhs:]: https://asciinema.org/a/338500

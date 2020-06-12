@@ -29,4 +29,3 @@ object.shift(x);
 [:ledger:]: https://unpkg.com/@extra-object/shift/
 [shift]: https://github.com/nodef/extra-object/wiki/shift
 [shift$]: https://github.com/nodef/extra-object/wiki/shift$
-[:vhs:]: https://asciinema.org/a/338492

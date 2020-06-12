@@ -36,4 +36,3 @@ object.swap$(x, 'a', 'd');
 [:ledger:]: https://unpkg.com/@extra-object/swap-update/
 [swap]: https://github.com/nodef/extra-object/wiki/swap
 [swap$]: https://github.com/nodef/extra-object/wiki/swap$
-[:vhs:]: https://asciinema.org/a/338497

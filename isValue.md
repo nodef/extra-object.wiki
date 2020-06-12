@@ -35,4 +35,3 @@ object.isValue(x, 3, null, v => Math.abs(v));
 [value]: https://github.com/nodef/extra-object/wiki/value
 [values]: https://github.com/nodef/extra-object/wiki/values
 [isValue]: https://github.com/nodef/extra-object/wiki/isValue
-[:vhs:]: https://asciinema.org/a/338471
