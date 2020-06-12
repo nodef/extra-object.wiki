@@ -1,6 +1,6 @@
 Finds key of an entry passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [search], [searchAll].<br>
-> Similar: [search], [searchValue].
+> Similar: [find], [search], [searchValue].
 
 ```javascript
 object.search(x, fn, [ths]);
@@ -34,3 +34,4 @@ object.search(x, v => v === 4);
 [searchAll]: https://github.com/nodef/extra-object/wiki/searchAll
 [searchValue]: https://github.com/nodef/extra-object/wiki/searchValue
 [:vhs:]: https://asciinema.org/a/338486
+[find]: https://github.com/nodef/extra-object/wiki/find

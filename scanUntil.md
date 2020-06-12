@@ -1,0 +1,32 @@
+Finds key of an entry failing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [scanWhile], [scanUntil].
+
+```javascript
+object.search(x, fn, [ths]);
+// x:   an object
+// fn:  test function (v, k, x)
+// ths: this argument
+```
+
+```javascript
+const object = require('extra-object');
+
+var x = {a: 1, b: 2, c: 3, d: 2};
+object.scanUntil(x, v => v % 2 === 0);
+// 'b'         ^
+
+object.scanUntil(x, v => v % 8 === 0);
+// null
+```
+
+### references
+
+- [List-Extra.elemIndex: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
+- [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
+- [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
+
+[:running:]: https://npm.runkit.com/@extra-object/search-until
+[:package:]: https://www.npmjs.com/package/@extra-object/search-until
+[:moon:]: https://www.npmjs.com/package/@extra-object/search-until.min
+[:ledger:]: https://unpkg.com/@extra-object/search-until/
+[:vhs:]: https://asciinema.org/a/338488
