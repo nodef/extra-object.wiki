@@ -3,7 +3,7 @@ Finds values of entries passing a test. [:running:] [:vhs:] [:package:] [:moon:]
 > Similar: [find], [search], [searchValue].
 
 ```javascript
-object.find(x, fn, [ths]);
+object.findAll(x, fn, [ths]);
 // x:   an object
 // fn:  test function (v, k, x)
 // ths: this argument
@@ -31,3 +31,7 @@ object.findAll(x, v => v % 8 === 0);
 [:package:]: https://www.npmjs.com/package/@extra-object/find-all
 [:moon:]: https://www.npmjs.com/package/@extra-object/find-all.min
 [:ledger:]: https://unpkg.com/@extra-object/find-all/
+[find]: https://github.com/nodef/extra-object/wiki/find
+[findAll]: https://github.com/nodef/extra-object/wiki/findAll
+[search]: https://github.com/nodef/extra-object/wiki/search
+[searchValue]: https://github.com/nodef/extra-object/wiki/searchValue

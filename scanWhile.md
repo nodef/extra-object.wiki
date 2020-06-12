@@ -1,8 +1,8 @@
-Finds key of an entry passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds key of first entry not passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [scanWhile], [scanUntil].
 
 ```javascript
-object.search(x, fn, [ths]);
+object.scanWhile(x, fn, [ths]);
 // x:   an object
 // fn:  test function (v, k, x)
 // ths: this argument
@@ -30,3 +30,9 @@ object.scanWhile(x, v => v % 8 !== 0);
 [:package:]: https://www.npmjs.com/package/@extra-object/search-while
 [:moon:]: https://www.npmjs.com/package/@extra-object/search-while.min
 [:ledger:]: https://unpkg.com/@extra-object/search-while/
+[scanWhile]: https://github.com/nodef/extra-object/wiki/scanWhile
+[scanUntil]: https://github.com/nodef/extra-object/wiki/scanUntil
+[:running:]: https://npm.runkit.com/@extra-object/scan-while
+[:package:]: https://www.npmjs.com/package/@extra-object/scan-while
+[:moon:]: https://www.npmjs.com/package/@extra-object/scan-while.min
+[:ledger:]: https://unpkg.com/@extra-object/scan-while/

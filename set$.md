@@ -3,10 +3,10 @@ Sets value at key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [get], [set], [remove].
 
 ```javascript
-array.set(x, i, v);
-// x: an array
-// i: index
-// v: value
+object.set$(x, k);
+// x: an object (updated)
+// k: key
+// --> x
 ```
 
 ```javascript
@@ -34,3 +34,7 @@ object.set$(x, 'd', 80);
 [:package:]: https://www.npmjs.com/package/@extra-object/set-update
 [:moon:]: https://www.npmjs.com/package/@extra-object/set-update.min
 [:ledger:]: https://unpkg.com/@extra-object/set-update/
+[set]: https://github.com/nodef/extra-object/wiki/set
+[set$]: https://github.com/nodef/extra-object/wiki/set$
+[get]: https://github.com/nodef/extra-object/wiki/get
+[remove]: https://github.com/nodef/extra-object/wiki/remove

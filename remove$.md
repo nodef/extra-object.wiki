@@ -3,10 +3,10 @@ Deletes an entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [get], [set], [remove].
 
 ```javascript
-array.set(x, i, v);
-// x: an array
-// i: index
-// v: value
+object.remove$(x, k);
+// x: an object (updated)
+// k: key
+// --> x
 ```
 
 ```javascript
@@ -34,3 +34,7 @@ object.remove$(x, 'd');
 [:package:]: https://www.npmjs.com/package/@extra-object/remove-update
 [:moon:]: https://www.npmjs.com/package/@extra-object/remove-update.min
 [:ledger:]: https://unpkg.com/@extra-object/remove-update/
+[remove]: https://github.com/nodef/extra-object/wiki/remove
+[remove$]: https://github.com/nodef/extra-object/wiki/remove$
+[get]: https://github.com/nodef/extra-object/wiki/get
+[set]: https://github.com/nodef/extra-object/wiki/set

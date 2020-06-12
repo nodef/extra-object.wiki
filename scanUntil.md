@@ -1,8 +1,8 @@
-Finds key of an entry failing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds key of first entry passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [scanWhile], [scanUntil].
 
 ```javascript
-object.search(x, fn, [ths]);
+object.scanUntil(x, fn, [ths]);
 // x:   an object
 // fn:  test function (v, k, x)
 // ths: this argument
@@ -30,3 +30,9 @@ object.scanUntil(x, v => v % 8 === 0);
 [:moon:]: https://www.npmjs.com/package/@extra-object/search-until.min
 [:ledger:]: https://unpkg.com/@extra-object/search-until/
 [:vhs:]: https://asciinema.org/a/338488
+[scanWhile]: https://github.com/nodef/extra-object/wiki/scanWhile
+[scanUntil]: https://github.com/nodef/extra-object/wiki/scanUntil
+[:running:]: https://npm.runkit.com/@extra-object/scan-until
+[:package:]: https://www.npmjs.com/package/@extra-object/scan-until
+[:moon:]: https://www.npmjs.com/package/@extra-object/scan-until.min
+[:ledger:]: https://unpkg.com/@extra-object/scan-until/

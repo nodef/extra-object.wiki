@@ -3,10 +3,11 @@ Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
-array.map(x, fn, [ths]);
-// x:   an array
-// fn:  map function (v, i, x)
+object.map$(x, fn, [ths]);
+// x:   an object (updated)
+// fn:  map function (v, k, x)
 // ths: this argument
+// --> x
 ```
 
 ```javascript
@@ -33,3 +34,10 @@ x;
 [:package:]: https://www.npmjs.com/package/@extra-object/map-update
 [:moon:]: https://www.npmjs.com/package/@extra-object/map-update.min
 [:ledger:]: https://unpkg.com/@extra-object/map-update/
+[map]: https://github.com/nodef/extra-object/wiki/map
+[map$]: https://github.com/nodef/extra-object/wiki/map$
+[reduce]: https://github.com/nodef/extra-object/wiki/reduce
+[filter]: https://github.com/nodef/extra-object/wiki/filter
+[filterAt]: https://github.com/nodef/extra-object/wiki/filterAt
+[reject]: https://github.com/nodef/extra-object/wiki/reject
+[rejectAt]: https://github.com/nodef/extra-object/wiki/rejectAt
