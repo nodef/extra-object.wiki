@@ -1,4 +1,4 @@
-Creates object from lisst. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Creates object from lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [fromEntries], [fromLists].
 
 ```javascript
