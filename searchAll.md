@@ -33,3 +33,4 @@ object.searchAll(x, v => Math.abs(v) === 2);
 [search]: https://github.com/nodef/extra-object/wiki/search
 [searchAll]: https://github.com/nodef/extra-object/wiki/searchAll
 [searchValue]: https://github.com/nodef/extra-object/wiki/searchValue
+[:vhs:]: https://asciinema.org/a/338770

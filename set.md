@@ -32,3 +32,4 @@ object.set(x, 'd', 80);
 [set$]: https://github.com/nodef/extra-object/wiki/set$
 [get]: https://github.com/nodef/extra-object/wiki/get
 [remove]: https://github.com/nodef/extra-object/wiki/remove
+[:vhs:]: https://asciinema.org/a/338774

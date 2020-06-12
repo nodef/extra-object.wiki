@@ -37,3 +37,4 @@ object.searchValue(x, 2, null, v => Math.abs(v));
 [searchValue]: https://github.com/nodef/extra-object/wiki/searchValue
 [searchValueAll]: https://github.com/nodef/extra-object/wiki/searchValueAll
 [search]: https://github.com/nodef/extra-object/wiki/search
+[:vhs:]: https://asciinema.org/a/338771

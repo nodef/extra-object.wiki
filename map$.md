@@ -40,3 +40,4 @@ x;
 [filterAt]: https://github.com/nodef/extra-object/wiki/filterAt
 [reject]: https://github.com/nodef/extra-object/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-object/wiki/rejectAt
+[:vhs:]: https://asciinema.org/a/338753

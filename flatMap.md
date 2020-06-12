@@ -36,3 +36,4 @@ object.flatMap(x, v => object.flat(v));
 [:ledger:]: https://unpkg.com/@extra-object/flat-map/
 [flat]: https://github.com/nodef/extra-object/wiki/flat
 [flatMap]: https://github.com/nodef/extra-object/wiki/flatMap
+[:vhs:]: https://asciinema.org/a/338732

@@ -34,3 +34,4 @@ object.search(x, v => v === 4);
 [searchAll]: https://github.com/nodef/extra-object/wiki/searchAll
 [searchValue]: https://github.com/nodef/extra-object/wiki/searchValue
 [find]: https://github.com/nodef/extra-object/wiki/find
+[:vhs:]: https://asciinema.org/a/338769

@@ -30,3 +30,4 @@ object.partitionAs(x, v => v % 3);
 [:ledger:]: https://unpkg.com/@extra-object/partition-as/
 [partition]: https://github.com/nodef/extra-object/wiki/partition
 [partitionAs]: https://github.com/nodef/extra-object/wiki/partitionAs
+[:vhs:]: https://asciinema.org/a/338758

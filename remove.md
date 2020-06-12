@@ -32,3 +32,4 @@ object.remove(x, 'd');
 [remove$]: https://github.com/nodef/extra-object/wiki/remove$
 [get]: https://github.com/nodef/extra-object/wiki/get
 [set]: https://github.com/nodef/extra-object/wiki/set
+[:vhs:]: https://asciinema.org/a/338766

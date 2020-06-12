@@ -34,3 +34,4 @@ object.max(x, null, v => Math.abs(v));
 [min]: https://github.com/nodef/extra-object/wiki/min
 [max]: https://github.com/nodef/extra-object/wiki/max
 [range]: https://github.com/nodef/extra-object/wiki/range
+[:vhs:]: https://asciinema.org/a/338755

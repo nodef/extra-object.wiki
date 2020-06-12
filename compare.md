@@ -45,3 +45,4 @@ object.compare(x, y, null, v => Math.abs(v));
 [:ledger:]: https://unpkg.com/@extra-object/compare/
 [compare]: https://github.com/nodef/extra-object/wiki/compare
 [isEqual]: https://github.com/nodef/extra-object/wiki/isEqual
+[:vhs:]: https://asciinema.org/a/338714

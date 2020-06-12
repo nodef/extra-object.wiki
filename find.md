@@ -34,3 +34,4 @@ object.find(x, v => v % 8 === 0);
 [findAll]: https://github.com/nodef/extra-object/wiki/findAll
 [search]: https://github.com/nodef/extra-object/wiki/search
 [searchValue]: https://github.com/nodef/extra-object/wiki/searchValue
+[:vhs:]: https://asciinema.org/a/338729
