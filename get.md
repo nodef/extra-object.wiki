@@ -33,3 +33,4 @@ object.get(x, 'd');
 [set]: https://github.com/nodef/extra-object/wiki/set
 [remove]: https://github.com/nodef/extra-object/wiki/remove
 [:vhs:]: https://asciinema.org/a/338735
+[getAll]: https://github.com/nodef/extra-object/wiki/getAll

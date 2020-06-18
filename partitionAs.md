@@ -2,10 +2,9 @@ Segregates values by similarity. [:running:] [:vhs:] [:package:] [:moon:] [:ledg
 > Alternatives: [partition], [partitionAs].
 
 ```javascript
-object.partitionAs(x, fn, [ths]);
-// x:   an object
-// fn:  map function (v, k, x)
-// ths: this argument
+object.partitionAs(x, fm);
+// x:  an object
+// fm: map function (v, k, x)
 ```
 
 ```javascript

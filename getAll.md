@@ -1,11 +1,11 @@
-Gets value at key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets values at keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [get], [getAll].<br>
 > Similar: [get], [set], [remove].
 
 ```javascript
-object.get(x, k);
-// x: an object
-// k: key
+object.getAll(x, ks);
+// x:  an object
+// ks: keys
 ```
 
 ```javascript
@@ -32,3 +32,9 @@ object.getAll(x, ['e']);
 [get]: https://github.com/nodef/extra-object/wiki/get
 [set]: https://github.com/nodef/extra-object/wiki/set
 [remove]: https://github.com/nodef/extra-object/wiki/remove
+[getAll]: https://github.com/nodef/extra-object/wiki/getAll
+[:running:]: https://npm.runkit.com/@extra-object/get-all
+[:vhs:]: https://asciinema.org/a/340869
+[:package:]: https://www.npmjs.com/package/@extra-object/get-all
+[:moon:]: https://www.npmjs.com/package/@extra-object/get-all.min
+[:ledger:]: https://unpkg.com/@extra-object/get-all/

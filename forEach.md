@@ -1,10 +1,9 @@
 Calls a function for each entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-object.forEach(x, fn, [ths]);
-// x:   an object
-// fn:  called function (v, k, x)
-// ths: this argument
+object.forEach(x, fc);
+// x:  an object
+// fc: called function (v, k, x)
 ```
 
 ```javascript

@@ -41,3 +41,4 @@ object.symmetricDifference(x, y);
 [symmetricDifference]: https://github.com/nodef/extra-object/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-object/wiki/isDisjoint
 [:vhs:]: https://asciinema.org/a/338783
+[symmetricDifference$]: https://github.com/nodef/extra-object/wiki/symmetricDifference$

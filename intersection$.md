@@ -2,10 +2,11 @@ Gives entries present in both objects. [:running:] [:vhs:] [:package:] [:moon:] 
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
-object.intersection(x, y, [fn]);
-// x:  an object
+object.intersection$(x, y, [fc]);
+// x:  an object (updated)
 // y:  another object
-// fn: combine function (a, b)
+// fc: combine function (a, b)
+// --> x
 ```
 
 ```javascript
@@ -42,3 +43,8 @@ object.intersection$(x, y, (a, b) => b);
 [difference]: https://github.com/nodef/extra-object/wiki/difference
 [symmetricDifference]: https://github.com/nodef/extra-object/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-object/wiki/isDisjoint
+[:running:]: https://npm.runkit.com/@extra-object/intersection-update
+[:vhs:]: https://asciinema.org/a/340870
+[:package:]: https://www.npmjs.com/package/@extra-object/intersection-update
+[:moon:]: https://www.npmjs.com/package/@extra-object/intersection-update.min
+[:ledger:]: https://unpkg.com/@extra-object/intersection-update/

@@ -2,10 +2,10 @@ Flattens nested object, using map function. [:running:] [:vhs:] [:package:] [:mo
 > Alternatives: [flat], [flatMap].
 
 ```javascript
-object.flatMap(x, [fn], [ths]);
-// x:   a nested object
-// fn:  map function (v, k, x)
-// ths: this argument
+object.flatMap(x, [fm], [ft]);
+// x:  a nested object
+// fm: map function (v, k, x)
+// ft: test function (v, k, x)
 ```
 
 ```javascript

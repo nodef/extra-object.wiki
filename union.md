@@ -3,10 +3,10 @@ Gives entries present in any object. [:running:] [:vhs:] [:package:] [:moon:] [:
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
-object.union(x, y, [fn]);
+object.union(x, y, [fc]);
 // x:  an object
 // y:  another object
-// fn: combine function (a, b)
+// fc: combine function (a, b)
 ```
 
 ```javascript

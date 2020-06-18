@@ -2,10 +2,9 @@ Finds key of first entry not passing a test. [:running:] [:vhs:] [:package:] [:m
 > Alternatives: [scanWhile], [scanUntil].
 
 ```javascript
-object.scanWhile(x, fn, [ths]);
-// x:   an object
-// fn:  test function (v, k, x)
-// ths: this argument
+object.scanWhile(x, ft);
+// x:  an object
+// ft: test function (v, k, x)
 ```
 
 ```javascript

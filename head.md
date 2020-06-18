@@ -2,8 +2,9 @@ Gets first entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [head], [tail].
 
 ```javascript
-object.head(x);
-// x: an object
+object.head(x, [ed]);
+// x:  an object
+// ed: default entry
 ```
 
 ```javascript

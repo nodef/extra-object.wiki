@@ -2,10 +2,10 @@ Gives entries present in both objects. [:running:] [:vhs:] [:package:] [:moon:] 
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
-object.intersection(x, y, [fn]);
+object.intersection(x, y, [fc]);
 // x:  an object
 // y:  another object
-// fn: combine function (a, b)
+// fc: combine function (a, b)
 ```
 
 ```javascript

@@ -4,7 +4,7 @@ Combines entries from objects. [:running:] [:vhs:] [:package:] [:moon:] [:ledger
 ```javascript
 object.zip(xs, [fm], [ft], [vd]);
 // xs: objects
-// fm: map function (vs, k, null)
+// fm: map function (vs, k)
 // ft: till function (dones) (some)
 // vd: default value
 ```

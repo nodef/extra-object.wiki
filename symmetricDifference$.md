@@ -3,9 +3,10 @@ Gives entries not present in both objects. [:running:] [:vhs:] [:package:] [:moo
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
-object.symmetricDifference(x, y);
-// x: an object
+object.symmetricDifference$(x, y);
+// x: an object (updated)
 // y: another object
+// --> x
 ```
 
 ```javascript
@@ -44,3 +45,9 @@ object.symmetricDifference$(x, y);
 [difference]: https://github.com/nodef/extra-object/wiki/difference
 [symmetricDifference]: https://github.com/nodef/extra-object/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-object/wiki/isDisjoint
+[symmetricDifference$]: https://github.com/nodef/extra-object/wiki/symmetricDifference$
+[:running:]: https://npm.runkit.com/@extra-object/symmetric-difference-update
+[:vhs:]: https://asciinema.org/a/340872
+[:package:]: https://www.npmjs.com/package/@extra-object/symmetric-difference-update
+[:moon:]: https://www.npmjs.com/package/@extra-object/symmetric-difference-update.min
+[:ledger:]: https://unpkg.com/@extra-object/symmetric-difference-update/
