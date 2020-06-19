@@ -1,8 +1,8 @@
-Lists all possible subobjects. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Lists all possible subsets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [subobject], [subobjects], [isSubobject].
 
 ```javascript
-object.subobjects(x, [n]);
+object.subsets(x, [n]);
 // x: an object
 // n: number of entries (-1 => any)
 ```
@@ -11,11 +11,11 @@ object.subobjects(x, [n]);
 const object = require('extra-object');
 
 var x = {a: 1, b: 2};
-[...object.subobjects(x)];
+[...object.subsets(x)];
 // [ {}, { a: 1 }, { b: 2 }, { a: 1, b: 2 } ]
 
 var x = {a: 1, b: 2, c: 3};
-[...object.subobjects(x)];
+[...object.subsets(x)];
 // [
 //   {},
 //   { a: 1 },
@@ -32,11 +32,11 @@ var x = {a: 1, b: 2, c: 3};
 
 - [Data.List.subsequences: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:subsequences)
 
-[:running:]: https://npm.runkit.com/@extra-object/subobjects
-[:package:]: https://www.npmjs.com/package/@extra-object/subobjects
-[:moon:]: https://www.npmjs.com/package/@extra-object/subobjects.min
-[:ledger:]: https://unpkg.com/@extra-object/subobjects/
 [subobject]: https://github.com/nodef/extra-object/wiki/subobject
 [subobjects]: https://github.com/nodef/extra-object/wiki/subobjects
 [isSubobject]: https://github.com/nodef/extra-object/wiki/isSubobject
-[:vhs:]: https://asciinema.org/a/338780
+[:running:]: https://npm.runkit.com/@extra-object/subsets
+[:vhs:]: https://asciinema.org/a/341149
+[:package:]: https://www.npmjs.com/package/@extra-object/subsets
+[:moon:]: https://www.npmjs.com/package/@extra-object/subsets.min
+[:ledger:]: https://unpkg.com/@extra-object/subsets/
