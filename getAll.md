@@ -38,3 +38,4 @@ object.getAll(x, ['e']);
 [:package:]: https://www.npmjs.com/package/@extra-object/get-all
 [:moon:]: https://www.npmjs.com/package/@extra-object/get-all.min
 [:ledger:]: https://unpkg.com/@extra-object/get-all/
+[getPath]: https://github.com/nodef/extra-object/wiki/getPath

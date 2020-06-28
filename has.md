@@ -32,3 +32,7 @@ object.has(x, 'c');
 [:package:]: https://www.npmjs.com/package/@extra-object/has
 [:moon:]: https://www.npmjs.com/package/@extra-object/has.min
 [:ledger:]: https://unpkg.com/@extra-object/has/
+[hasValue]: https://github.com/nodef/extra-object/wiki/hasValue
+[hasEntry]: https://github.com/nodef/extra-object/wiki/hasEntry
+[hasSubset]: https://github.com/nodef/extra-object/wiki/hasSubset
+[hasPath]: https://github.com/nodef/extra-object/wiki/hasPath

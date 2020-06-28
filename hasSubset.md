@@ -42,3 +42,7 @@ object.hasSubset(x, y, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-object/has-subset
 [:moon:]: https://www.npmjs.com/package/@extra-object/has-subset.min
 [:ledger:]: https://unpkg.com/@extra-object/has-subset/
+[has]: https://github.com/nodef/extra-object/wiki/has
+[hasValue]: https://github.com/nodef/extra-object/wiki/hasValue
+[hasEntry]: https://github.com/nodef/extra-object/wiki/hasEntry
+[hasPath]: https://github.com/nodef/extra-object/wiki/hasPath

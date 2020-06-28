@@ -34,3 +34,4 @@ object.get(x, 'd');
 [remove]: https://github.com/nodef/extra-object/wiki/remove
 [:vhs:]: https://asciinema.org/a/338735
 [getAll]: https://github.com/nodef/extra-object/wiki/getAll
+[getPath]: https://github.com/nodef/extra-object/wiki/getPath

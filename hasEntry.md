@@ -37,3 +37,7 @@ object.hasEntry(x, ['c', 3], null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-object/has-entry
 [:moon:]: https://www.npmjs.com/package/@extra-object/has-entry.min
 [:ledger:]: https://unpkg.com/@extra-object/has-entry/
+[has]: https://github.com/nodef/extra-object/wiki/has
+[hasValue]: https://github.com/nodef/extra-object/wiki/hasValue
+[hasSubset]: https://github.com/nodef/extra-object/wiki/hasSubset
+[hasPath]: https://github.com/nodef/extra-object/wiki/hasPath
