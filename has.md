@@ -23,11 +23,3 @@ object.has(x, 'c');
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 - [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)
 
-[:running:]: https://npm.runkit.com/@extra-object/is-key
-[:package:]: https://www.npmjs.com/package/@extra-object/is-key
-[:moon:]: https://www.npmjs.com/package/@extra-object/is-key.min
-[:ledger:]: https://unpkg.com/@extra-object/is-key/
-[key]: https://github.com/nodef/extra-object/wiki/key
-[keys]: https://github.com/nodef/extra-object/wiki/keys
-[has]: https://github.com/nodef/extra-object/wiki/has
-[:vhs:]: https://asciinema.org/a/338747
