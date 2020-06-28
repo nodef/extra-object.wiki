@@ -1,5 +1,5 @@
 Lists all values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [value], [values], [isValue].
+> Similar: [value], [values], [hasValue].
 
 ```javascript
 object.values(x);
@@ -24,5 +24,5 @@ object.values(x);
 [:ledger:]: https://unpkg.com/@extra-object/values/
 [value]: https://github.com/nodef/extra-object/wiki/value
 [values]: https://github.com/nodef/extra-object/wiki/values
-[isValue]: https://github.com/nodef/extra-object/wiki/isValue
+[hasValue]: https://github.com/nodef/extra-object/wiki/hasValue
 [:vhs:]: https://asciinema.org/a/338791

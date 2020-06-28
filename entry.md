@@ -1,5 +1,5 @@
 Picks an arbitrary entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [entry], [entries], [isEntry].
+> Similar: [entry], [entries], [hasEntry].
 
 ```javascript
 object.entry(x, [r]);
@@ -28,5 +28,5 @@ object.entry(x, 0.5);
 [:ledger:]: https://unpkg.com/@extra-object/entry/
 [entry]: https://github.com/nodef/extra-object/wiki/entry
 [entries]: https://github.com/nodef/extra-object/wiki/entries
-[isEntry]: https://github.com/nodef/extra-object/wiki/isEntry
+[hasEntry]: https://github.com/nodef/extra-object/wiki/hasEntry
 [:vhs:]: https://asciinema.org/a/338723

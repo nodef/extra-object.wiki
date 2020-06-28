@@ -1,8 +1,8 @@
 Checks if object has a subset. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [subset], [subsets], [isSubset].
+> Similar: [subset], [subsets], [hasSubset].
 
 ```javascript
-object.isSubset(x, y, [fc], [fm]);
+object.hasSubset(x, y, [fc], [fm]);
 // x:  an object
 // y:  subset?
 // fc: compare function (a, b)
@@ -14,17 +14,17 @@ const object = require('extra-object');
 
 var x = {a: 1, b: 2, c: 3, d: 4};
 var y = {b: 2, d: 4};
-object.isSubset(x, y);
+object.hasSubset(x, y);
 // true
 
 var y = {b: -2, d: -4};
-object.isSubset(x, y);
+object.hasSubset(x, y);
 // false
 
-object.isSubset(x, y, (a, b) => Math.abs(a) - Math.abs(b));
+object.hasSubset(x, y, (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-object.isSubset(x, y, null, v => Math.abs(v));
+object.hasSubset(x, y, null, v => Math.abs(v));
 // true
 ```
 
@@ -35,7 +35,7 @@ object.isSubset(x, y, null, v => Math.abs(v));
 
 [subset]: https://github.com/nodef/extra-object/wiki/subset
 [subsets]: https://github.com/nodef/extra-object/wiki/subsets
-[isSubset]: https://github.com/nodef/extra-object/wiki/isSubset
+[hasSubset]: https://github.com/nodef/extra-object/wiki/hasSubset
 [:running:]: https://npm.runkit.com/@extra-object/is-subset
 [:vhs:]: https://asciinema.org/a/341147
 [:package:]: https://www.npmjs.com/package/@extra-object/is-subset

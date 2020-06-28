@@ -1,8 +1,8 @@
 Checks if object has an entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [entry], [entries], [isEntry].
+> Similar: [entry], [entries], [hasEntry].
 
 ```javascript
-object.isEntry(x, e, [fc], [fm]);
+object.hasEntry(x, e, [fc], [fm]);
 // x:  an object
 // e:  entry?
 // fc: compare function (a, b)
@@ -13,13 +13,13 @@ object.isEntry(x, e, [fc], [fm]);
 const object = require('extra-object');
 
 var x = {a: 1, b: 2, c: -3};
-object.isEntry(x, ['c', 3]);
+object.hasEntry(x, ['c', 3]);
 // false
 
-object.isEntry(x, ['c', 3], (a, b) => Math.abs(a) - Math.abs(b));
+object.hasEntry(x, ['c', 3], (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-object.isEntry(x, ['c', 3], null, v => Math.abs(v));
+object.hasEntry(x, ['c', 3], null, v => Math.abs(v));
 // true
 ```
 
@@ -34,5 +34,5 @@ object.isEntry(x, ['c', 3], null, v => Math.abs(v));
 [:ledger:]: https://unpkg.com/@extra-object/is-entry/
 [entry]: https://github.com/nodef/extra-object/wiki/entry
 [entries]: https://github.com/nodef/extra-object/wiki/entries
-[isEntry]: https://github.com/nodef/extra-object/wiki/isEntry
+[hasEntry]: https://github.com/nodef/extra-object/wiki/hasEntry
 [:vhs:]: https://asciinema.org/a/338745

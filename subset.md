@@ -1,5 +1,5 @@
 Picks an arbitrary subset. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [subset], [subsets], [isSubset].
+> Similar: [subset], [subsets], [hasSubset].
 
 ```javascript
 object.subset(x, [n], [r]);
@@ -31,7 +31,7 @@ object.subset(x, 2, 0.3);
 
 [subset]: https://github.com/nodef/extra-object/wiki/subset
 [subsets]: https://github.com/nodef/extra-object/wiki/subsets
-[isSubset]: https://github.com/nodef/extra-object/wiki/isSubset
+[hasSubset]: https://github.com/nodef/extra-object/wiki/hasSubset
 [:running:]: https://npm.runkit.com/@extra-object/subset
 [:vhs:]: https://asciinema.org/a/341148
 [:package:]: https://www.npmjs.com/package/@extra-object/subset

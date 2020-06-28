@@ -1,5 +1,5 @@
 Picks an arbitrary key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [key], [keys], [isKey].
+> Similar: [key], [keys], [has].
 
 ```javascript
 object.key(x, [r]);
@@ -28,5 +28,5 @@ object.key(x, 0.5);
 [:ledger:]: https://unpkg.com/@extra-object/key/
 [key]: https://github.com/nodef/extra-object/wiki/key
 [keys]: https://github.com/nodef/extra-object/wiki/keys
-[isKey]: https://github.com/nodef/extra-object/wiki/isKey
+[has]: https://github.com/nodef/extra-object/wiki/has
 [:vhs:]: https://asciinema.org/a/338750

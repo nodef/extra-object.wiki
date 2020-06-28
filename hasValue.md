@@ -1,8 +1,8 @@
 Checks if object has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [value], [values], [isValue].
+> Similar: [value], [values], [hasValue].
 
 ```javascript
-object.isValue(x, v, [fc], [fm]);
+object.hasValue(x, v, [fc], [fm]);
 // x:  an object
 // v:  value?
 // fc: compare function (a, b)
@@ -13,13 +13,13 @@ object.isValue(x, v, [fc], [fm]);
 const object = require('extra-object');
 
 var x = {a: 1, b: 2, c: -3};
-object.isValue(x, 3);
+object.hasValue(x, 3);
 // false
 
-object.isValue(x, 3, (a, b) => Math.abs(a) - Math.abs(b));
+object.hasValue(x, 3, (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-object.isValue(x, 3, null, v => Math.abs(v));
+object.hasValue(x, 3, null, v => Math.abs(v));
 // true
 ```
 
@@ -34,5 +34,5 @@ object.isValue(x, 3, null, v => Math.abs(v));
 [:ledger:]: https://unpkg.com/@extra-object/is-value/
 [value]: https://github.com/nodef/extra-object/wiki/value
 [values]: https://github.com/nodef/extra-object/wiki/values
-[isValue]: https://github.com/nodef/extra-object/wiki/isValue
+[hasValue]: https://github.com/nodef/extra-object/wiki/hasValue
 [:vhs:]: https://asciinema.org/a/338749

@@ -1,8 +1,8 @@
 Checks if object has a key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [key], [keys], [isKey].
+> Similar: [key], [keys], [has].
 
 ```javascript
-object.isKey(x, k);
+object.has(x, k);
 // x: an object
 // k: key?
 ```
@@ -11,10 +11,10 @@ object.isKey(x, k);
 const object = require('extra-object');
 
 var x = {a: 1, b: 2, c: -3};
-object.isKey(x, 'd');
+object.has(x, 'd');
 // false
 
-object.isKey(x, 'c');
+object.has(x, 'c');
 // true
 ```
 
@@ -29,5 +29,5 @@ object.isKey(x, 'c');
 [:ledger:]: https://unpkg.com/@extra-object/is-key/
 [key]: https://github.com/nodef/extra-object/wiki/key
 [keys]: https://github.com/nodef/extra-object/wiki/keys
-[isKey]: https://github.com/nodef/extra-object/wiki/isKey
+[has]: https://github.com/nodef/extra-object/wiki/has
 [:vhs:]: https://asciinema.org/a/338747
