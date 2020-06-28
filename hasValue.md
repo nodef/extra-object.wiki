@@ -28,3 +28,11 @@ object.hasValue(x, 3, null, v => Math.abs(v));
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 - [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)
 
+[value]: https://github.com/nodef/extra-object/wiki/value
+[values]: https://github.com/nodef/extra-object/wiki/values
+[hasValue]: https://github.com/nodef/extra-object/wiki/hasValue
+[:running:]: https://npm.runkit.com/@extra-object/has-value
+[:vhs:]: https://asciinema.org/a/343838
+[:package:]: https://www.npmjs.com/package/@extra-object/has-value
+[:moon:]: https://www.npmjs.com/package/@extra-object/has-value.min
+[:ledger:]: https://unpkg.com/@extra-object/has-value/

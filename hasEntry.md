@@ -28,3 +28,11 @@ object.hasEntry(x, ['c', 3], null, v => Math.abs(v));
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 - [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)
 
+[entry]: https://github.com/nodef/extra-object/wiki/entry
+[entries]: https://github.com/nodef/extra-object/wiki/entries
+[hasEntry]: https://github.com/nodef/extra-object/wiki/hasEntry
+[:running:]: https://npm.runkit.com/@extra-object/has-entry
+[:vhs:]: https://asciinema.org/a/343836
+[:package:]: https://www.npmjs.com/package/@extra-object/has-entry
+[:moon:]: https://www.npmjs.com/package/@extra-object/has-entry.min
+[:ledger:]: https://unpkg.com/@extra-object/has-entry/
