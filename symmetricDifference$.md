@@ -36,10 +36,6 @@ object.symmetricDifference$(x, y);
 - [_.differenceWith: lodash](https://lodash.com/docs/4.17.15#differenceWith)
 - [Array.remove: sugarjs](https://sugarjs.com/docs/#/Array/remove)
 
-[:running:]: https://npm.runkit.com/@extra-object/symmetric-difference
-[:package:]: https://www.npmjs.com/package/@extra-object/symmetric-difference
-[:moon:]: https://www.npmjs.com/package/@extra-object/symmetric-difference.min
-[:ledger:]: https://unpkg.com/@extra-object/symmetric-difference/
 [union]: https://github.com/nodef/extra-object/wiki/union
 [intersection]: https://github.com/nodef/extra-object/wiki/intersection
 [difference]: https://github.com/nodef/extra-object/wiki/difference

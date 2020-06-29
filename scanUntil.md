@@ -24,10 +24,6 @@ object.scanUntil(x, v => v % 8 === 0);
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[:running:]: https://npm.runkit.com/@extra-object/search-until
-[:package:]: https://www.npmjs.com/package/@extra-object/search-until
-[:moon:]: https://www.npmjs.com/package/@extra-object/search-until.min
-[:ledger:]: https://unpkg.com/@extra-object/search-until/
 [scanWhile]: https://github.com/nodef/extra-object/wiki/scanWhile
 [scanUntil]: https://github.com/nodef/extra-object/wiki/scanUntil
 [:running:]: https://npm.runkit.com/@extra-object/scan-until

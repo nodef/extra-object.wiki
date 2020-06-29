@@ -25,10 +25,6 @@ object.getAll(x, ['e']);
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)
 - [Array.at: sugarjs](https://sugarjs.com/docs/#/Array/at)
 
-[:running:]: https://npm.runkit.com/@extra-object/get
-[:package:]: https://www.npmjs.com/package/@extra-object/get
-[:moon:]: https://www.npmjs.com/package/@extra-object/get.min
-[:ledger:]: https://unpkg.com/@extra-object/get/
 [get]: https://github.com/nodef/extra-object/wiki/get
 [set]: https://github.com/nodef/extra-object/wiki/set
 [remove]: https://github.com/nodef/extra-object/wiki/remove
