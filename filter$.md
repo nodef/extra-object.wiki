@@ -1,12 +1,15 @@
-Keeps entries which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Keep entries which pass a test.
+
 > Alternatives: [filter], [filter$].<br>
-> Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
+> Similar: [filter], [filterAt].<br>
+> Similar: [map], [reduce], [filter], [reject].
+
+<br>
 
 ```javascript
-object.filter$(x, ft);
+function filter$(x, ft)
 // x:  an object (updated)
 // ft: test function (v, k, x)
-// --> x
 ```
 
 ```javascript
@@ -14,20 +17,17 @@ const object = require('extra-object');
 
 var x = {a: 1, b: 2, c: 3, d: 4, e: 5};
 object.filter$(x, v => v % 2 === 1);
-// { a: 1, c: 3, e: 5 }
+// → { a: 1, c: 3, e: 5 }
 
 x;
-// { a: 1, c: 3, e: 5 }
+// → { a: 1, c: 3, e: 5 }
 
 var x = {a: 1, b: 2, c: 3, d: 4, e: 5};
 object.filter$(x, v => v % 2 === 0);
-// { b: 2, d: 4 }
+// → { b: 2, d: 4 }
 ```
 
-[:running:]: https://npm.runkit.com/@extra-object/filter-update
-[:package:]: https://www.npmjs.com/package/@extra-object/filter-update
-[:moon:]: https://www.npmjs.com/package/@extra-object/filter-update.min
-[:ledger:]: https://unpkg.com/@extra-object/filter-update/
+
 [filter]: https://github.com/nodef/extra-object/wiki/filter
 [filter$]: https://github.com/nodef/extra-object/wiki/filter$
 [map]: https://github.com/nodef/extra-object/wiki/map
@@ -35,4 +35,3 @@ object.filter$(x, v => v % 2 === 0);
 [filterAt]: https://github.com/nodef/extra-object/wiki/filterAt
 [reject]: https://github.com/nodef/extra-object/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-object/wiki/rejectAt
-[:vhs:]: https://asciinema.org/a/338725

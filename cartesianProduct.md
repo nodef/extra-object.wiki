@@ -1,8 +1,11 @@
-Lists cartesian product of objects. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+List cartesian product of objects.
+
 > Similar: [cartesianProduct], [zip].
 
+<br>
+
 ```javascript
-object.cartesianProduct(xs, [fm]);
+function cartesianProduct(xs, fm)
 // xs: objects
 // fm: map function (vs)
 ```
@@ -13,27 +16,24 @@ const object = require('extra-object');
 var x = {a: 1, b: 2, c: 3};
 var y = {d: 10, e: 20};
 [...object.cartesianProduct([x, y])];
-// [
-//   { a: 1, d: 10 },
-//   { a: 1, e: 20 },
-//   { b: 2, d: 10 },
-//   { b: 2, e: 20 },
-//   { c: 3, d: 10 },
-//   { c: 3, e: 20 }
-// ]
+// → [
+// →   { a: 1, d: 10 },
+// →   { a: 1, e: 20 },
+// →   { b: 2, d: 10 },
+// →   { b: 2, e: 20 },
+// →   { c: 3, d: 10 },
+// →   { c: 3, e: 20 }
+// → ]
 
 [...object.cartesianProduct([x, y], a => object.max(a))];
-// [
-//   [ 'd', 10 ],
-//   [ 'e', 20 ],
-//   [ 'd', 10 ],
-//   [ 'e', 20 ],
-//   [ 'd', 10 ],
-//   [ 'e', 20 ]
-// ]
+// → [ 10, 20, 10, 20, 10, 20 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.Set.cartesianProduct: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:cartesianProduct)
 - [List-Extra.cartesianProduct: elm](https://package.elm-lang.org/packages/elm-community/list-extra/latest/List-Extra#cartesianProduct)
@@ -43,10 +43,6 @@ var y = {d: 10, e: 20};
 - [cartesian-product: @izaakschroeder](https://www.npmjs.com/package/cartesian-product)
 - [cartesian: @alexindigo](https://www.npmjs.com/package/cartesian)
 
-[:running:]: https://npm.runkit.com/@extra-object/cartesian-product
-[:package:]: https://www.npmjs.com/package/@extra-object/cartesian-product
-[:moon:]: https://www.npmjs.com/package/@extra-object/cartesian-product.min
-[:ledger:]: https://unpkg.com/@extra-object/cartesian-product/
+
 [cartesianProduct]: https://github.com/nodef/extra-object/wiki/cartesianProduct
 [zip]: https://github.com/nodef/extra-object/wiki/zip
-[:vhs:]: https://asciinema.org/a/338712

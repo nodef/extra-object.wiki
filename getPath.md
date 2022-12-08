@@ -1,10 +1,13 @@
-Gets value at path in a nested object. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [get], [getAll], [getPath].<br>
-> Similar: [hasPath], [getPath], [setPath$], [removePath$].<br>
-> Similar: [get], [set], [remove].
+Get value at path in a nested object.
+
+> Similar: [hasPath], [getPath], [removePath$].<br>
+> Similar: [get], [getAll], [getPath].<br>
+> Similar: [get], [set], [swap], [remove].
+
+<br>
 
 ```javascript
-object.getPath(x, p);
+function getPath(x, p)
 // x: a nested object
 // p: path
 ```
@@ -14,16 +17,20 @@ const object = require('extra-object');
 
 var x = {a: {b: 2, c: 3}, d: 4};
 object.getPath(x, ['d']);
-// 4
+// → 4
 
 object.getPath(x, ['a', 'b']);
-// 2
+// → 2
 
 object.getPath(x, ['a', 'b', 'c']);
-// undefined
+// → undefined
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [ArrayList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html#get(int))
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)
@@ -37,8 +44,4 @@ object.getPath(x, ['a', 'b', 'c']);
 [removePath$]: https://github.com/nodef/extra-object/wiki/removePath$
 [set]: https://github.com/nodef/extra-object/wiki/set
 [remove]: https://github.com/nodef/extra-object/wiki/remove
-[:running:]: https://npm.runkit.com/@extra-object/get-path
-[:vhs:]: https://asciinema.org/a/343841
-[:package:]: https://www.npmjs.com/package/@extra-object/get-path
-[:moon:]: https://www.npmjs.com/package/@extra-object/get-path.min
-[:ledger:]: https://unpkg.com/@extra-object/get-path/
+[swap]: https://github.com/nodef/extra-object/wiki/swap

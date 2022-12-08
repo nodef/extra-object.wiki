@@ -1,12 +1,15 @@
-Gets object without given keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Get object without given keys.
+
 > Alternatives: [rejectAt], [rejectAt$].<br>
-> Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
+> Similar: [reject], [rejectAt].<br>
+> Similar: [map], [reduce], [filter], [reject].
+
+<br>
 
 ```javascript
-object.rejectAt$(x, ks);
+function rejectAt$(x, ks)
 // x:  an object (updated)
 // ks: keys
-// --> x
 ```
 
 ```javascript
@@ -14,17 +17,21 @@ const object = require('extra-object');
 
 var x = {a: 1, b: 2, c: 3, d: 4, e: 5};
 object.rejectAt$(x, ['a', 'c', 'e']);
-// { b: 2, d: 4 }
+// → { b: 2, d: 4 }
 
 x;
-// { b: 2, d: 4 }
+// → { b: 2, d: 4 }
 
 var x = {a: 1, b: 2, c: 3, d: 4, e: 5};
 object.rejectAt$(x, ['b', 'd']);
-// { a: 1, c: 3, e: 5 }
+// → { a: 1, c: 3, e: 5 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.filter: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:filter)
 - [Array.prototype.filter: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
@@ -41,10 +48,7 @@ object.rejectAt$(x, ['b', 'd']);
 - [Array.compact: sugarjs](https://sugarjs.com/docs/#/Array/compact)
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
 
-[:running:]: https://npm.runkit.com/@extra-object/reject-at-update
-[:package:]: https://www.npmjs.com/package/@extra-object/reject-at-update
-[:moon:]: https://www.npmjs.com/package/@extra-object/reject-at-update.min
-[:ledger:]: https://unpkg.com/@extra-object/reject-at-update/
+
 [rejectAt]: https://github.com/nodef/extra-object/wiki/rejectAt
 [rejectAt$]: https://github.com/nodef/extra-object/wiki/rejectAt$
 [map]: https://github.com/nodef/extra-object/wiki/map
@@ -52,4 +56,3 @@ object.rejectAt$(x, ['b', 'd']);
 [filter]: https://github.com/nodef/extra-object/wiki/filter
 [filterAt]: https://github.com/nodef/extra-object/wiki/filterAt
 [reject]: https://github.com/nodef/extra-object/wiki/reject
-[:vhs:]: https://asciinema.org/a/338763

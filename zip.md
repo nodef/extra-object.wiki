@@ -1,37 +1,44 @@
-Combines entries from objects. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Combine matching entries from objects.
+
 > Similar: [cartesianProduct], [zip].
 
+<br>
+
 ```javascript
-object.zip(xs, [fm], [ft], [vd]);
+function zip(xs, fm, fe, vd?)
 // xs: objects
 // fm: map function (vs, k)
-// ft: till function (dones) (some)
+// fe: end function (dones) [array.some]
 // vd: default value
 ```
 
 ```javascript
 const object = require('extra-object');
-const array = require('extra-array');
+const array  = require('extra-array');
 
 var x = {a: 1, b: 2, c: 3};
 var y = {a: 10, b: 20};
 object.zip([x, y]);
-// { a: [ 1, 10 ], b: [ 2, 20 ] } (shortest)
+// → { a: [ 1, 10 ], b: [ 2, 20 ] } (shortest)
 
 object.zip([x, y], ([a, b]) => a + b);
-// { a: 11, b: 22 }
+// → { a: 11, b: 22 }
 
 object.zip([x, y], null, array.some);
-// { a: [ 1, 10 ], b: [ 2, 20 ] } (shortest)
+// → { a: [ 1, 10 ], b: [ 2, 20 ] } (shortest)
 
 object.zip([x, y], null, array.every, 0);
-// { a: [ 1, 10 ], b: [ 2, 20 ], c: [ 3, 0 ] } (longest)
+// → { a: [ 1, 10 ], b: [ 2, 20 ], c: [ 3, 0 ] } (longest)
 
 object.zip([x, y], null, array.head, 0);
-// { a: [ 1, 10 ], b: [ 2, 20 ], c: [ 3, 0 ] } (first)
+// → { a: [ 1, 10 ], b: [ 2, 20 ], c: [ 3, 0 ] } (first)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.zipWith: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:zipWith)
 - [List-Extra.zip: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#zip)
@@ -42,10 +49,6 @@ object.zip([x, y], null, array.head, 0);
 - [_.zipWith: lodash](https://lodash.com/docs/4.17.15#zipWith)
 - [Array.zip: sugarjs](https://sugarjs.com/docs/#/Array/zip)
 
-[:running:]: https://npm.runkit.com/@extra-object/zip
-[:package:]: https://www.npmjs.com/package/@extra-object/zip
-[:moon:]: https://www.npmjs.com/package/@extra-object/zip.min
-[:ledger:]: https://unpkg.com/@extra-object/zip/
+
 [cartesianProduct]: https://github.com/nodef/extra-object/wiki/cartesianProduct
 [zip]: https://github.com/nodef/extra-object/wiki/zip
-[:vhs:]: https://asciinema.org/a/338792

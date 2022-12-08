@@ -1,9 +1,11 @@
-Checks if nested object has a path. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [has], [hasValue], [hasEntry], [hasSubset], [hasPath].<br>
-> Similar: [hasPath], [getPath], [setPath$], [removePath$].
+Check if nested object has a path.
+
+> Similar: [hasPath], [getPath], [removePath$].
+
+<br>
 
 ```javascript
-object.hasPath(x, p);
+function hasPath(x, p)
 // x: a nested object
 // p: path
 ```
@@ -13,16 +15,20 @@ const object = require('extra-object');
 
 var x = {a: {b: 2, c: 3}, d: 4};
 object.hasPath(x, ['d']);
-// true
+// → true
 
 object.hasPath(x, ['a', 'b']);
-// true
+// → true
 
 object.hasPath(x, ['a', 'b', 'c']);
-// false
+// → false
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [ArrayList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html#get(int))
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)
@@ -36,8 +42,3 @@ object.hasPath(x, ['a', 'b', 'c']);
 [getPath]: https://github.com/nodef/extra-object/wiki/getPath
 [setPath$]: https://github.com/nodef/extra-object/wiki/setPath$
 [removePath$]: https://github.com/nodef/extra-object/wiki/removePath$
-[:running:]: https://npm.runkit.com/@extra-object/has-path
-[:vhs:]: https://asciinema.org/a/343842
-[:package:]: https://www.npmjs.com/package/@extra-object/has-path
-[:moon:]: https://www.npmjs.com/package/@extra-object/has-path.min
-[:ledger:]: https://unpkg.com/@extra-object/has-path/

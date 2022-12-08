@@ -1,10 +1,14 @@
-Breaks object into chunks of given size. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Break object into chunks of given size.
+
+> Similar: [partition], [chunk].
+
+<br>
 
 ```javascript
-object.chunk(x, [n], [s]);
+function chunk(x, n, s)
 // x: an object
-// n: chunk size (1)
-// s: chunk step (n)
+// n: chunk size [1]
+// s: chunk step [n]
 ```
 
 ```javascript
@@ -12,20 +16,24 @@ const object = require('extra-object');
 
 var x = {a: 1, b: 2, c: 3, d: 4, e: 5, f: 6, g: 7, h: 8};
 object.chunk(x, 3);
-// [ { a: 1, b: 2, c: 3 }, { d: 4, e: 5, f: 6 }, { g: 7, h: 8 } ]
+// → [ { a: 1, b: 2, c: 3 }, { d: 4, e: 5, f: 6 }, { g: 7, h: 8 } ]
 
 object.chunk(x, 2, 3);
-// [ { a: 1, b: 2 }, { d: 4, e: 5 }, { g: 7, h: 8 } ]
+// → [ { a: 1, b: 2 }, { d: 4, e: 5 }, { g: 7, h: 8 } ]
 
 object.chunk(x, 4, 3);
-// [
-//   { a: 1, b: 2, c: 3, d: 4 },
-//   { d: 4, e: 5, f: 6, g: 7 },
-//   { g: 7, h: 8 }
-// ]
+// → [
+// →   { a: 1, b: 2, c: 3, d: 4 },
+// →   { d: 4, e: 5, f: 6, g: 7 },
+// →   { g: 7, h: 8 }
+// → ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.groupsOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#groupsOf)
 - [iterable_chunk: PHP](https://www.php.net/manual/en/function.iterable-chunk.php)
@@ -39,9 +47,5 @@ object.chunk(x, 4, 3);
 - [chunk: @ryancole](https://www.npmjs.com/package/chunk)
 - [iterable.chunk: @zhiyelee](https://www.npmjs.com/package/iterable.chunk)
 - [chunk-iterable: @haio](https://www.npmjs.com/package/chunk-iterable)
-
-[:running:]: https://npm.runkit.com/@extra-object/chunk
-[:package:]: https://www.npmjs.com/package/@extra-object/chunk
-[:moon:]: https://www.npmjs.com/package/@extra-object/chunk.min
-[:ledger:]: https://unpkg.com/@extra-object/chunk/
-[:vhs:]: https://asciinema.org/a/338713
+[partition]: https://github.com/nodef/extra-object/wiki/partition
+[chunk]: https://github.com/nodef/extra-object/wiki/chunk

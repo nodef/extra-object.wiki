@@ -1,9 +1,13 @@
-Gets object with given keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Get object with given keys.
+
 > Alternatives: [filterAt], [filterAt$].<br>
-> Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
+> Similar: [filter], [filterAt].<br>
+> Similar: [map], [reduce], [filter], [reject].
+
+<br>
 
 ```javascript
-object.filterAt(x, ks);
+function filterAt(x, ks)
 // x:  an object
 // ks: keys
 ```
@@ -13,13 +17,17 @@ const object = require('extra-object');
 
 var x = {a: 1, b: 2, c: 3, d: 4, e: 5};
 object.filterAt(x, ['a', 'c', 'e']);
-// { a: 1, c: 3, e: 5 }
+// → { a: 1, c: 3, e: 5 }
 
 object.filterAt(x, ['b', 'd']);
-// { b: 2, d: 4 }
+// → { b: 2, d: 4 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.filter: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:filter)
 - [Array.prototype.filter: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
@@ -36,10 +44,7 @@ object.filterAt(x, ['b', 'd']);
 - [Array.compact: sugarjs](https://sugarjs.com/docs/#/Array/compact)
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
 
-[:running:]: https://npm.runkit.com/@extra-object/filter-at
-[:package:]: https://www.npmjs.com/package/@extra-object/filter-at
-[:moon:]: https://www.npmjs.com/package/@extra-object/filter-at.min
-[:ledger:]: https://unpkg.com/@extra-object/filter-at/
+
 [filterAt]: https://github.com/nodef/extra-object/wiki/filterAt
 [filterAt$]: https://github.com/nodef/extra-object/wiki/filterAt$
 [map]: https://github.com/nodef/extra-object/wiki/map
@@ -47,4 +52,3 @@ object.filterAt(x, ['b', 'd']);
 [filter]: https://github.com/nodef/extra-object/wiki/filter
 [reject]: https://github.com/nodef/extra-object/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-object/wiki/rejectAt
-[:vhs:]: https://asciinema.org/a/338728

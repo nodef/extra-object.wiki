@@ -1,8 +1,12 @@
-Lists all key-value pairs. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+List all key-value pairs.
+
+> Similar: [entries], [hasEntry], [randomEntry].<br>
 > Similar: [keys], [values], [entries].
 
+<br>
+
 ```javascript
-object.entries(x);
+function entries(x)
 // x: an object
 ```
 
@@ -11,18 +15,20 @@ const object = require('extra-object');
 
 var x = {a: 1, b: 2, c: 3};
 object.entries(x);
-// [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ] ]
+// → [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.entries: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries)
 
-[:running:]: https://npm.runkit.com/@extra-object/entries
-[:package:]: https://www.npmjs.com/package/@extra-object/entries
-[:moon:]: https://www.npmjs.com/package/@extra-object/entries.min
-[:ledger:]: https://unpkg.com/@extra-object/entries/
+
 [keys]: https://github.com/nodef/extra-object/wiki/keys
 [values]: https://github.com/nodef/extra-object/wiki/values
 [entries]: https://github.com/nodef/extra-object/wiki/entries
-[:vhs:]: https://asciinema.org/a/338722
+[hasEntry]: https://github.com/nodef/extra-object/wiki/hasEntry
+[randomEntry]: https://github.com/nodef/extra-object/wiki/randomEntry

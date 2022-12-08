@@ -1,12 +1,14 @@
-Gives entries of object not present in another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Obtain entries not present in another object.
+
 > Alternatives: [difference], [difference$].<br>
-> Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
+> Similar: [isDisjoint], [union], [intersection], [difference], [symmetricDifference].
+
+<br>
 
 ```javascript
-object.difference$(x, y);
+function difference$(x, y)
 // x: an object (updated)
 // y: another object
-// --> x
 ```
 
 ```javascript
@@ -15,18 +17,22 @@ const object = require('extra-object');
 var x = {a: 1, b: 2, c: 3, d: 4, e: 5};
 var y = {b: 2, d: 4};
 object.difference$(x, y);
-// { a: 1, c: 3, e: 5 }
+// → { a: 1, c: 3, e: 5 }
 
 x;
-// { a: 1, c: 3, e: 5 }
+// → { a: 1, c: 3, e: 5 }
 
 var x = {a: 1, b: 2, c: 3, d: 4, e: 5};
 var y = {b: -2, d: -4};
 object.difference$(x, y);
-// { a: 1, c: 3, e: 5 }
+// → { a: 1, c: 3, e: 5 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.\\: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:-92--92-)
 - [Data.Set.difference: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:difference)
@@ -42,8 +48,3 @@ object.difference$(x, y);
 [symmetricDifference]: https://github.com/nodef/extra-object/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-object/wiki/isDisjoint
 [difference$]: https://github.com/nodef/extra-object/wiki/difference$
-[:running:]: https://npm.runkit.com/@extra-object/difference-update
-[:vhs:]: https://asciinema.org/a/340868
-[:package:]: https://www.npmjs.com/package/@extra-object/difference-update
-[:moon:]: https://www.npmjs.com/package/@extra-object/difference-update.min
-[:ledger:]: https://unpkg.com/@extra-object/difference-update/

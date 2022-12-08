@@ -1,12 +1,14 @@
-Gives entries not present in both objects. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Obtain entries not present in both objects.
+
 > Alternatives: [symmetricDifference], [symmetricDifference$].<br>
-> Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
+> Similar: [isDisjoint], [union], [intersection], [difference], [symmetricDifference].
+
+<br>
 
 ```javascript
-object.symmetricDifference$(x, y);
+function symmetricDifference$(x, y)
 // x: an object (updated)
 // y: another object
-// --> x
 ```
 
 ```javascript
@@ -15,18 +17,22 @@ const object = require('extra-object');
 var x = {a: 1, b: 2, c: 3, d: 4};
 var y = {c: 30, d: 40, e: 50, f: 60};
 object.symmetricDifference$(x, y);
-// { a: 1, b: 2, e: 50, f: 60 }
+// → { a: 1, b: 2, e: 50, f: 60 }
 
 x;
-// { a: 1, b: 2, e: 50, f: 60 }
+// → { a: 1, b: 2, e: 50, f: 60 }
 
 var x = {a: 1, b: 2, c: 3, d: 4};
 var y = {d: 40, e: 50, f: 60};
 object.symmetricDifference$(x, y);
-// { a: 1, b: 2, c: 3, e: 50, f: 60 }
+// → { a: 1, b: 2, c: 3, e: 50, f: 60 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.\\: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:-92--92-)
 - [Data.Set.difference: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:difference)
@@ -42,8 +48,3 @@ object.symmetricDifference$(x, y);
 [symmetricDifference]: https://github.com/nodef/extra-object/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-object/wiki/isDisjoint
 [symmetricDifference$]: https://github.com/nodef/extra-object/wiki/symmetricDifference$
-[:running:]: https://npm.runkit.com/@extra-object/symmetric-difference-update
-[:vhs:]: https://asciinema.org/a/340872
-[:package:]: https://www.npmjs.com/package/@extra-object/symmetric-difference-update
-[:moon:]: https://www.npmjs.com/package/@extra-object/symmetric-difference-update.min
-[:ledger:]: https://unpkg.com/@extra-object/symmetric-difference-update/

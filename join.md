@@ -1,10 +1,14 @@
-Joins entries together. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Join entries together into a string.
+
+> Similar: [concat], [join].
+
+<br>
 
 ```javascript
-object.join(x, [sep], [asc]);
+function join(x, sep, asc)
 // x:   an object
-// sep: separator (,)
-// asc: associator (=)
+// sep: separator [,]
+// asc: associator [=]
 ```
 
 ```javascript
@@ -12,18 +16,18 @@ const object = require('extra-object');
 
 var x = {a: 1, b: 2, c: 3};
 object.join(x);
-// 'a=1,b=2,c=3'
+// → 'a=1,b=2,c=3'
 
 object.join(x, ', ', ' => ');
-// 'a => 1, b => 2, c => 3'
+// → 'a => 1, b => 2, c => 3'
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.join: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join)
-
-[:running:]: https://npm.runkit.com/@extra-object/join
-[:vhs:]: https://asciinema.org/a/340871
-[:package:]: https://www.npmjs.com/package/@extra-object/join
-[:moon:]: https://www.npmjs.com/package/@extra-object/join.min
-[:ledger:]: https://unpkg.com/@extra-object/join/
+[concat]: https://github.com/nodef/extra-object/wiki/concat
+[join]: https://github.com/nodef/extra-object/wiki/join

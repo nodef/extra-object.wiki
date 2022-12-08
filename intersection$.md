@@ -1,12 +1,16 @@
-Gives entries present in both objects. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
+Obtain entries present in both objects.
+
+> Alternatives: [intersection], [intersection$].<br>
+> Similar: [intersectionKeys], [intersection].<br>
+> Similar: [isDisjoint], [union], [intersection], [difference], [symmetricDifference].
+
+<br>
 
 ```javascript
-object.intersection$(x, y, [fc]);
+function intersection$(x, y, fc)
 // x:  an object (updated)
 // y:  another object
 // fc: combine function (a, b)
-// --> x
 ```
 
 ```javascript
@@ -15,17 +19,21 @@ const object = require('extra-object');
 var x = {a: 1, b: 2, c: 3, d: 4};
 var y = {b: 20, c: 30, e: 50};
 object.intersection$(x, y);
-// { b: 2, c: 3 }
+// → { b: 2, c: 3 }
 
 x;
-// { b: 2, c: 3 }
+// → { b: 2, c: 3 }
 
 var x = {a: 1, b: 2, c: 3, d: 4};
 object.intersection$(x, y, (a, b) => b);
-// { b: 20, c: 30 }
+// → { b: 20, c: 30 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.Set.intersection: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:intersection)
 - [Set.intersection: Python](https://www.programiz.com/python-programming/methods/set/intersection)
@@ -39,8 +47,5 @@ object.intersection$(x, y, (a, b) => b);
 [difference]: https://github.com/nodef/extra-object/wiki/difference
 [symmetricDifference]: https://github.com/nodef/extra-object/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-object/wiki/isDisjoint
-[:running:]: https://npm.runkit.com/@extra-object/intersection-update
-[:vhs:]: https://asciinema.org/a/340870
-[:package:]: https://www.npmjs.com/package/@extra-object/intersection-update
-[:moon:]: https://www.npmjs.com/package/@extra-object/intersection-update.min
-[:ledger:]: https://unpkg.com/@extra-object/intersection-update/
+[intersection$]: https://github.com/nodef/extra-object/wiki/intersection$
+[intersectionKeys]: https://github.com/nodef/extra-object/wiki/intersectionKeys

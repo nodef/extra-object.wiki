@@ -1,12 +1,14 @@
-Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Transform values of an object.
+
 > Alternatives: [map], [map$].<br>
-> Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
+> Similar: [map], [reduce], [filter], [reject].
+
+<br>
 
 ```javascript
-object.map$(x, fm);
+function map$(x, fm)
 // x:  an object (updated)
 // fm: map function (v, k, x)
-// --> x
 ```
 
 ```javascript
@@ -14,13 +16,17 @@ const object = require('extra-object');
 
 var x = {a: 1, b: 2, c: 3, d: 4};
 object.map$(x, v => v * 2);
-// { a: 2, b: 4, c: 6, d: 8 }
+// → { a: 2, b: 4, c: 6, d: 8 }
 
 x;
-// { a: 2, b: 4, c: 6, d: 8 }
+// → { a: 2, b: 4, c: 6, d: 8 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.map: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:map)
 - [Array.prototype.map: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map)
@@ -28,10 +34,7 @@ x;
 - [Array.map: sugarjs](https://sugarjs.com/docs/#/Array/map)
 - [filter-collection: @dimd13](https://www.npmjs.com/package/filter-collection)
 
-[:running:]: https://npm.runkit.com/@extra-object/map-update
-[:package:]: https://www.npmjs.com/package/@extra-object/map-update
-[:moon:]: https://www.npmjs.com/package/@extra-object/map-update.min
-[:ledger:]: https://unpkg.com/@extra-object/map-update/
+
 [map]: https://github.com/nodef/extra-object/wiki/map
 [map$]: https://github.com/nodef/extra-object/wiki/map$
 [reduce]: https://github.com/nodef/extra-object/wiki/reduce
@@ -39,4 +42,3 @@ x;
 [filterAt]: https://github.com/nodef/extra-object/wiki/filterAt
 [reject]: https://github.com/nodef/extra-object/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-object/wiki/rejectAt
-[:vhs:]: https://asciinema.org/a/338753

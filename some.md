@@ -1,8 +1,11 @@
-Checks if any value satisfies a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Check if any value satisfies a test.
+
 > Similar: [some], [every].
 
+<br>
+
 ```javascript
-object.some(x, ft);
+function some(x, ft)
 // x:  an object
 // ft: test function (v, k, x)
 ```
@@ -12,22 +15,22 @@ const object = require('extra-object');
 
 var x = {a: 1, b: 2, c: -3, d: -4};
 object.some(x, v => v > 10);
-// false
+// → false
 
 object.some(x, v => v < 0);
-// true
+// → true
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.some: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/some)
 - [any: Python](https://docs.python.org/3/library/functions.html#any)
 - [Array.some: sugarjs](https://sugarjs.com/docs/#/Array/some)
 
-[:running:]: https://npm.runkit.com/@extra-object/some
-[:package:]: https://www.npmjs.com/package/@extra-object/some
-[:moon:]: https://www.npmjs.com/package/@extra-object/some.min
-[:ledger:]: https://unpkg.com/@extra-object/some/
+
 [some]: https://github.com/nodef/extra-object/wiki/some
 [every]: https://github.com/nodef/extra-object/wiki/every
-[:vhs:]: https://asciinema.org/a/338778
